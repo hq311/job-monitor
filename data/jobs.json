@@ -1,5 +1,5 @@
 {
-  "data_changed_at": "2026-11-21T17:30:27+08:00",
+  "data_changed_at": "2026-11-25T19:03:54+08:00",
   "jobs": {
     "00f759a2f953e575f257bdf3b069dfbb": {
       "categories": [
@@ -739,7 +739,7 @@
       "expired_at": null,
       "expires_at": "2026-12-06",
       "first_seen_at": "2026-11-07T16:37:13+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -788,10 +788,10 @@
       "employment_types": [
         "Full Time"
       ],
-      "expired_at": null,
+      "expired_at": "2026-11-25T19:03:54+08:00",
       "expires_at": "2026-11-25",
       "first_seen_at": "2026-09-24T15:30:40+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -801,7 +801,7 @@
         "Professional"
       ],
       "posted_at": "2026-10-26",
-      "reopened_at": "2026-10-30T16:26:09+08:00",
+      "reopened_at": null,
       "salary_max": 7500,
       "salary_min": 4000,
       "salary_period": "Monthly",
@@ -827,7 +827,7 @@
       ],
       "source_job_id": "3c79e9aeca01c71ebadb4b2a9cdc8868",
       "source_job_post_id": "MCF-2026-1666352",
-      "status": "active",
+      "status": "expired",
       "title": "ASSOCIATE, ACTUARIAL SERVICES",
       "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/associate-actuarial-services-hsbc-life-3c79e9aeca01c71ebadb4b2a9cdc8868",
       "vacancies": 1
@@ -1117,7 +1117,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1378,7 +1378,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1430,7 +1430,7 @@
       "expired_at": null,
       "expires_at": "2026-12-16",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -1865,7 +1865,7 @@
       "expired_at": null,
       "expires_at": "2026-12-12",
       "first_seen_at": "2026-11-15T17:05:25+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2020,7 +2020,7 @@
       "expired_at": null,
       "expires_at": "2026-12-01",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: CHUBB ASIA PACIFIC PTE. LTD."
@@ -2072,7 +2072,7 @@
       "expired_at": null,
       "expires_at": "2026-12-02",
       "first_seen_at": "2026-11-03T17:20:08+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2474,6 +2474,59 @@
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/assistant-managersenior-executive-actuarial-income-insurance-9ec3a31dea21d833c1b0c37354e03128",
       "vacancies": 1
     },
+    "a13175eda2ea58519f238f09f296b466": {
+      "categories": [
+        "Insurance",
+        "Others"
+      ],
+      "company": "ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)",
+      "company_uen": "T08FC7171K",
+      "description": "The Opportunity\nZurich is a leading global insurer in Singapore with a distinguished, multi-line proposition for corporate and commercial clients. As the Lead UI/UX Product Designer, you will own the end-to-end experience of a complex, AI-enabled commercial insurance platform serving multiple lines of business and markets, from hands-on design craft through to shaping how agentic AI changes the way underwriters work.\nYou will work closely with the Product Owner, AI Engineers and Data Scientists to ensure the right experience is built, making design decisions that drive adoption, operational efficiency and real business outcomes as the platform scales globally.\nKey Job Accountabilities\nOwn the end-to-end UX across all underwriting journeys, including submissions, risk evidence, review, referrals, recommendations and follow-up, taking accountability for experience coherence across interconnected workflows, not just isolated screens. Define how journeys fit together across lines of business and ensure the experience holds up under the complexity of real underwriting decisions.\nLead the rethinking of underwriting workflows for agentic AI, defining where agents gather evidence, execute tasks, surface exceptions and bring humans into decisions at the right moment, with the right context. Drive the design of interaction patterns that make AI-assisted decisions transparent and trustworthy, including explainability, data provenance, uncertainty states, human-approval moments and clear error recovery, establishing the benchmark for how the product handles trust and usability together.\nLearn unfamiliar insurance domains by working directly with underwriters, mapping their decision logic and translating expert workflows into intuitive interfaces that reduce reliance on user guides. Drive continuous improvement in adoption, task completion and operational efficiency through embedded research and usability practices, using data and feedback to make informed design decisions.\nBuild, own and govern a scalable design system, defining reusable components, interaction patterns and standards that hold consistently across lines of business and scale to new markets. Establish shared design and engineering ownership of the component library, with documentation and governance that sustains quality and reduces dependency on any single individual.\nDeliver production-ready interfaces for data-rich, decision-heavy workflows with rigorous handling of interaction states, permission logic, exceptions, uncertainty and human-approval flows. Work at a level of precision and fidelity that removes ambiguity from engineering handoff and drives delivery velocity rather than creating it.\nDrive cross-functional alignment with Product, Data Science, Engineering and frontend teams, leading design input across discovery, backlog definition and MVP scoping, and shaping solutions from first principles. Bring product thinking and delivery judgement to bear, taking ownership beyond the design brief where it accelerates outcomes for the team.\nPresent design decisions, rationale and trade-offs clearly to senior business leaders and regional stakeholders, building alignment effectively and confidently. Set and uphold design standards across the product, and constructively challenge decisions where shortcuts could compromise experience quality or long-term maintainability.\nQualifications, Experience & Skills\nAt least 8 years of relevant experience in UX/UI design, with a portfolio demonstrating end-to-end ownership of complex enterprise platforms, regulated products or decision-heavy workflows, with clear evidence of design system maturity and measurable impact on usability or adoption.\nExpert Figma skills and a proven track record of building and governing scalable design systems and component libraries across teams and product areas.\nStrong judgement in AI-assisted experience patterns, including explainability, data provenance, user control, uncertainty states and human oversight, with the ability to design for trust and usability in equal measure.\nProven ability to learn complex domains quickly, working closely with expert users and progressing from ambiguity to testable design decisions with a high degree of ownership.\nStrong command of technical constraints and design-to-code handoff, with a track record of shaping product direction, not just executing it, in fast-moving, cross-functional delivery environments.\nConfident and credible communicator, able to align senior stakeholders and articulate design trade-offs in clear business terms.",
+      "employment_types": [
+        "Permanent"
+      ],
+      "expired_at": null,
+      "expires_at": "2026-12-25",
+      "first_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
+      ],
+      "minimum_years_experience": 8,
+      "position_levels": [
+        "Manager"
+      ],
+      "posted_at": "2026-11-25",
+      "reopened_at": null,
+      "salary_max": 19500,
+      "salary_min": 15000,
+      "salary_period": "Monthly",
+      "skills": [
+        "Business Travel Arrangements",
+        "Business and Market Development",
+        "Continuous Improvement Management",
+        "risk statements",
+        "Insurance Administration",
+        "Supervisory Skills",
+        "Strategic Design",
+        "Trust Management",
+        "Reviewing",
+        "Governance solutions",
+        "Referral Management",
+        "Design-Build",
+        "Decision Making",
+        "integrated workflow",
+        "Test Case Design",
+        "Technical Design"
+      ],
+      "source_job_id": "a13175eda2ea58519f238f09f296b466",
+      "source_job_post_id": "MCF-2026-2109730",
+      "status": "active",
+      "title": "Lead UI/UX Product Designer",
+      "url": "https://www.mycareersfuture.gov.sg/job/insurance/lead-uiux-product-designer-zurich-insurance-company-a13175eda2ea58519f238f09f296b466",
+      "vacancies": 1
+    },
     "a4de22f49b34fdc421686d55c24b47f4": {
       "categories": [
         "Banking and Finance"
@@ -2597,7 +2650,7 @@
       "expired_at": null,
       "expires_at": "2026-11-30",
       "first_seen_at": "2026-09-12T15:03:54+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -3058,7 +3111,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3167,7 +3220,7 @@
       "expired_at": null,
       "expires_at": "2026-12-18",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3263,10 +3316,10 @@
       "employment_types": [
         "Full Time"
       ],
-      "expired_at": null,
+      "expired_at": "2026-11-25T19:03:54+08:00",
       "expires_at": "2026-11-25",
       "first_seen_at": "2026-09-26T15:26:12+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3276,7 +3329,7 @@
         "Professional"
       ],
       "posted_at": "2026-10-26",
-      "reopened_at": "2026-10-30T16:26:09+08:00",
+      "reopened_at": null,
       "salary_max": 8000,
       "salary_min": 4000,
       "salary_period": "Monthly",
@@ -3300,7 +3353,7 @@
       ],
       "source_job_id": "d3c4c04679f1f7eaa9d3e2530c10c867",
       "source_job_post_id": "MCF-2026-1691869",
-      "status": "active",
+      "status": "expired",
       "title": "ASSOCIATE, ACTUARIAL SERVICES",
       "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/associate-actuarial-services-hsbc-life-d3c4c04679f1f7eaa9d3e2530c10c867",
       "vacancies": 1
@@ -3626,7 +3679,7 @@
       "expired_at": null,
       "expires_at": "2026-12-06",
       "first_seen_at": "2026-11-07T16:37:13+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3935,7 +3988,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4196,7 +4249,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-23T18:34:27+08:00",
+      "last_seen_at": "2026-11-25T19:03:54+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4735,6 +4788,17 @@
       "fetched": 49,
       "matching": 15,
       "new": 0,
+      "reopened": 0,
+      "status": "success"
+    },
+    {
+      "active": 14,
+      "checked_at": "2026-11-25T19:03:54+08:00",
+      "data_changed": true,
+      "expired": 2,
+      "fetched": 57,
+      "matching": 16,
+      "new": 1,
       "reopened": 0,
       "status": "success"
     }
