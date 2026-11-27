@@ -1,5 +1,5 @@
 {
-  "data_changed_at": "2026-11-25T19:03:54+08:00",
+  "data_changed_at": "2026-11-27T18:43:13+08:00",
   "jobs": {
     "00f759a2f953e575f257bdf3b069dfbb": {
       "categories": [
@@ -739,7 +739,7 @@
       "expired_at": null,
       "expires_at": "2026-12-06",
       "first_seen_at": "2026-11-07T16:37:13+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -1117,7 +1117,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1378,7 +1378,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1430,7 +1430,7 @@
       "expired_at": null,
       "expires_at": "2026-12-16",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -1865,7 +1865,7 @@
       "expired_at": null,
       "expires_at": "2026-12-12",
       "first_seen_at": "2026-11-15T17:05:25+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2020,7 +2020,7 @@
       "expired_at": null,
       "expires_at": "2026-12-01",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: CHUBB ASIA PACIFIC PTE. LTD."
@@ -2072,7 +2072,7 @@
       "expired_at": null,
       "expires_at": "2026-12-02",
       "first_seen_at": "2026-11-03T17:20:08+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2272,10 +2272,10 @@
       "employment_types": [
         "Full Time"
       ],
-      "expired_at": "2026-10-24T15:06:54+08:00",
-      "expires_at": "2026-10-24",
+      "expired_at": null,
+      "expires_at": "2026-12-26",
       "first_seen_at": "2026-09-26T15:26:12+08:00",
-      "last_seen_at": "2026-10-24T15:06:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -2284,8 +2284,8 @@
       "position_levels": [
         "Executive"
       ],
-      "posted_at": "2026-09-24",
-      "reopened_at": null,
+      "posted_at": "2026-11-26",
+      "reopened_at": "2026-11-27T18:43:13+08:00",
       "salary_max": 16000,
       "salary_min": 8000,
       "salary_period": "Monthly",
@@ -2306,7 +2306,7 @@
       ],
       "source_job_id": "95735e4c8ce8fe7c2d6d3526ecd4a1a5",
       "source_job_post_id": "MCF-2026-1692159",
-      "status": "expired",
+      "status": "active",
       "title": "Marketing Actuary (Life/Health)",
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/marketing-actuary-general-reinsurance-ag-singapore-branch-95735e4c8ce8fe7c2d6d3526ecd4a1a5",
       "vacancies": 1
@@ -2488,7 +2488,7 @@
       "expired_at": null,
       "expires_at": "2026-12-25",
       "first_seen_at": "2026-11-25T19:03:54+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -2525,6 +2525,59 @@
       "status": "active",
       "title": "Lead UI/UX Product Designer",
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/lead-uiux-product-designer-zurich-insurance-company-a13175eda2ea58519f238f09f296b466",
+      "vacancies": 1
+    },
+    "a473b37fd9e110925584125fa2f1c012": {
+      "categories": [
+        "Admin / Secretarial",
+        "Insurance"
+      ],
+      "company": "ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)",
+      "company_uen": "T08FC7171K",
+      "description": "The Opportunity\nAre you interested in gaining practical experience in general insurance and learning how underwriting operations work?\nAs an Underwriting Services Intern, you will support the team in policy administration, data processing and operational improvement activities. You will work closely with Underwriter and Underwriting Services colleagues, gaining exposure to the insurance policy lifecycle while developing your analytical, digital and problem-solving skills.\nThis internship offers an opportunity to learn in a collaborative, multinational environment and contribute to meaningful projects that improve operational quality and efficiency.\nWhat You Will Do\nSupport policy processing activities for the Singapore General Insurance business.\nReview and organize information to ensure policy records are accurate, complete and properly maintained.\nSupport the team in investigating data, reconciliation and processing discrepancies.\nAssist with enquiries and follow up on outstanding information or documentation.\nParticipate in process improvement, simplification and automation initiatives.\nSupport User Acceptance Testing, defect testing and system implementation activities.\nHelp prepare reports, trackers and operational updates using Microsoft Excel.\nProvide additional support during peak renewal and busy periods.\nPerform other administrative and project-related duties assigned by the supervisor.\nFollow established procedures and comply with the company’s risk, governance and compliance requirements.\nThese responsibilities retain the specialist role’s focus on accurate policy processing, reconciliation, system testing and process improvement, while positioning the work as supervised learning appropriate for an intern.\nWhat You Will Learn\nFundamentals of commercial insurance and underwriting operations.\nThe end-to-end policy administration and processing lifecycle.\nHow insurance data is captured, checked and maintained.\nHow Underwriting and Underwriting Services teams collaborate.\nPractical application of data analysis, process improvement and system testing.\nProfessional communication and stakeholder management in a multinational environment.\nPreferred Skills\nProficient in Microsoft Excel, Word and PowerPoint.\nStrong analytical, problem-solving and attention-to-detail skills.\nGood communication and teamwork skills.\nInterest in insurance, business operations and digital transformation.\nFamiliarity with AI tools such as Microsoft Copilot, Power BI, Power Automate, Python or automation tools is an advantage.\nProactive, curious and willing to learn, with good task and time management.\nQualifications\nCurrently pursuing a Diploma or Degree in Business, Insurance, Finance, Data Analytics, Information Systems, Artificial Intelligence, Computer Science or a related discipline.\nOpen to students in their second, third or final year of study.\nAvailable for a full-time internship, duration between 3 months to 6 months.",
+      "employment_types": [
+        "Internship/Attachment"
+      ],
+      "expired_at": null,
+      "expires_at": "2026-12-26",
+      "first_seen_at": "2026-11-27T18:43:13+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
+      ],
+      "minimum_years_experience": 0,
+      "position_levels": [
+        "Fresh/entry level"
+      ],
+      "posted_at": "2026-11-26",
+      "reopened_at": null,
+      "salary_max": 1200,
+      "salary_min": 1200,
+      "salary_period": "Monthly",
+      "skills": [
+        "Team Monitoring",
+        "Process Improvement",
+        "Information Systems",
+        "Documentation",
+        "Artificial Intelligence",
+        "Defect Analysis",
+        "Renewals",
+        "Advanced Microsoft Excel",
+        "Computer Science",
+        "policy documents",
+        "General Insurance",
+        "incoming enquiries",
+        "User Acceptance Testing",
+        "Finance",
+        "student attendance",
+        "Insurance"
+      ],
+      "source_job_id": "a473b37fd9e110925584125fa2f1c012",
+      "source_job_post_id": "MCF-2026-2117000",
+      "status": "active",
+      "title": "Underwriting Services Intern",
+      "url": "https://www.mycareersfuture.gov.sg/job/admin/underwriting-services-intern-zurich-insurance-company-a473b37fd9e110925584125fa2f1c012",
       "vacancies": 1
     },
     "a4de22f49b34fdc421686d55c24b47f4": {
@@ -2650,7 +2703,7 @@
       "expired_at": null,
       "expires_at": "2026-11-30",
       "first_seen_at": "2026-09-12T15:03:54+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -3111,7 +3164,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3220,7 +3273,7 @@
       "expired_at": null,
       "expires_at": "2026-12-18",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3679,7 +3732,7 @@
       "expired_at": null,
       "expires_at": "2026-12-06",
       "first_seen_at": "2026-11-07T16:37:13+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3975,6 +4028,58 @@
       "url": "https://www.mycareersfuture.gov.sg/job/consulting/intern-actuarial-services-msig-asia-f01d09bb39a0c54ac1fb473a6da69f1b",
       "vacancies": 1
     },
+    "f0a28f8373007b63657c3b7165f369bf": {
+      "categories": [
+        "Insurance"
+      ],
+      "company": "ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)",
+      "company_uen": "T08FC7171K",
+      "description": "Job Purpose\nWe are seeking a motivated and innovative Associate AI Engineer to join us. In this role, you will support the design, development, and deployment of AI and machine learning solutions that enhance customer experiences, improve business processes, and drive operational efficiency.\nWorking alongside experienced Data Scientists, AI Engineers, and business stakeholders, you will gain hands-on experience with machine learning models, generative AI applications, AI agents, and cloud-based AI platforms.\nKey Responsibilities\nAssist in developing and deploying AI and machine learning solutions to address business challenges and enhance operational performance.\nWork with business and technical teams to understand requirements, gather data, and support the delivery of AI-driven use cases.\nBuild, test, and maintain machine learning models using structured and unstructured data.\nSupport the development of Generative AI applications, including chatbots, copilots, AI agents, document intelligence, and knowledge retrieval solutions.\nParticipate in the deployment and monitoring of AI solutions in cloud platforms such as Azure or AWS.\nAssist in data preparation, feature engineering, model evaluation, and performance optimization activities.\nDevelop and maintain APIs and integrations to operationalize AI models and services.\nSupport AI model observability, monitoring, and reporting to ensure reliability and performance in production.\nCollaborate with Data Engineers and Platform Engineers to improve AI and data infrastructure capabilities.\nStay current with emerging AI technologies, machine learning techniques, and industry best practices.\nEducation\nBachelor's degree in Computer Science, Data Science, Artificial Intelligence, Engineering, Mathematics, Statistics, or a related discipline.\nTechnical Skills\n1 to 3 years of experience in AI, machine learning, software engineering, data science, or related technical fields.\nBasic understanding of machine learning concepts and algorithms.\nKnowledge of Python and common data science libraries such as Pandas, NumPy, Scikit-learn, and PyTorch or TensorFlow.\nFamiliarity with Generative AI and Large Language Models (LLMs).\nUnderstanding of prompt engineering, Retrieval-Augmented Generation (RAG), or AI Agents is advantageous.\nExposure to Natural Language Processing (NLP), OCR, computer vision, or document intelligence solutions is a plus.\nBasic understanding of cloud platforms such as Microsoft Azure or AWS.\nFamiliarity with API development frameworks such as FastAPI or Flask is desirable.\nKnowledge of Git, CI/CD practices, and MLOps concepts is beneficial.\nSoft Skills\nStrong analytical and problem-solving skills.\nCuriosity and passion for learning new technologies.\nGood communication and collaboration skills.\nAbility to work effectively in a team environment.\nWillingness to learn from senior engineers and contribute to innovative AI initiatives.\nPreferred Experience\nAcademic, internship, or project experience involving machine learning, AI, software development, or data analytics.\nExposure to Generative AI technologies such as Azure OpenAI, OpenAI, Anthropic Claude, or similar platforms.\nExperience in insurance, financial services, or regulated industries would be advantageous but not required.",
+      "employment_types": [
+        "Permanent"
+      ],
+      "expired_at": null,
+      "expires_at": "2026-12-26",
+      "first_seen_at": "2026-11-27T18:43:13+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
+      ],
+      "minimum_years_experience": 1,
+      "position_levels": [
+        "Fresh/entry level"
+      ],
+      "posted_at": "2026-11-26",
+      "reopened_at": null,
+      "salary_max": 6000,
+      "salary_min": 4500,
+      "salary_period": "Monthly",
+      "skills": [
+        "Chatbot",
+        "Azure AI",
+        "API Development",
+        "Microsoft Azure",
+        "Generative AI Application Development and Deployment",
+        "AI Agents",
+        "AWS",
+        "Model Evaluation",
+        "Technical Requirements Gathering",
+        "Generative AI Application Development and Deployment in Financial Services",
+        "Monitoring",
+        "Production Support",
+        "Feature Engineering",
+        "Structured data analysis",
+        "Data Preparation",
+        "Testing"
+      ],
+      "source_job_id": "f0a28f8373007b63657c3b7165f369bf",
+      "source_job_post_id": "MCF-2026-2116444",
+      "status": "active",
+      "title": "Associate AI Engineer",
+      "url": "https://www.mycareersfuture.gov.sg/job/insurance/associate-ai-engineer-zurich-insurance-company-f0a28f8373007b63657c3b7165f369bf",
+      "vacancies": 1
+    },
     "f11c3f7fccc3655a73b6375edb111125": {
       "categories": [
         "Insurance"
@@ -3988,7 +4093,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4249,7 +4354,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-25T19:03:54+08:00",
+      "last_seen_at": "2026-11-27T18:43:13+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4800,6 +4905,17 @@
       "matching": 16,
       "new": 1,
       "reopened": 0,
+      "status": "success"
+    },
+    {
+      "active": 17,
+      "checked_at": "2026-11-27T18:43:13+08:00",
+      "data_changed": true,
+      "expired": 0,
+      "fetched": 60,
+      "matching": 17,
+      "new": 2,
+      "reopened": 1,
       "status": "success"
     }
   ]
