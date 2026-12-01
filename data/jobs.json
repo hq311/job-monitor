@@ -1,5 +1,5 @@
 {
-  "data_changed_at": "2026-11-27T18:43:13+08:00",
+  "data_changed_at": "2026-12-02T03:00:20+08:00",
   "jobs": {
     "00f759a2f953e575f257bdf3b069dfbb": {
       "categories": [
@@ -208,6 +208,59 @@
       "status": "expired",
       "title": "Actuarial Valuation",
       "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/actuarial-valuation-prudential-assurance-company-singapore-06406b123c03618c17f4bb9a61e35073",
+      "vacancies": 1
+    },
+    "07a54e75648bd7076717073b9a8180bd": {
+      "categories": [
+        "Information Technology",
+        "Insurance"
+      ],
+      "company": "CHUBB ASIA PACIFIC PTE. LTD.",
+      "company_uen": "197500425H",
+      "description": "Purpose\nThe Technical Product Manager (TPM) for Claims Platforms is a leadership role within COG Claims. Unlike a traditional business PM, this role sits firmly at the intersection of product thinking and platform architecture — owning the capability and data landscape across all COG platforms and owning the business intent, engineering execution, and architectural integrity.\nThe TPM is a key partner to the Principal Engineer in the ongoing simplification, scalability, and resilience programme across COG platforms. All Platform Business Analysts report into this role, positioning the TPM as the single source of truth for requirements, capability decisions, and cross-platform product coherence.\nResponsibilities\n1. End-to-End Transaction Flow Ownership\nOwn and maintain the authoritative map of claims transaction flows end-to-end across all COG platforms.\nIdentify friction points, redundancies, and failure modes in transaction paths, and drive their resolution.\nEnsure transaction flow design decisions are aligned to simplification and resilience goals.\n2. Data Flow & Data Residency Governance\nDefine and govern where data should reside across the claims platform landscape — which system of record owns which data entity.\nPrevent data duplication and fragmentation by enforcing clear data ownership boundaries.\nCollaborate with architects and engineering leads to align data flow designs to privacy, compliance, and performance requirements.\n3. Capability Architecture & Layer Governance\nFor every capability under consideration, answer the critical question: which layer should own it — and equally, which layer must not own it.\nPrevent capability creep across platform boundaries (e.g., business logic leaking into integration layers, UI logic embedded in backend services).\nMaintain and evolve a capability registry that maps features and functions to their correct architectural home.\nWork closely with the Principal Engineer to enforce layering principles as platforms are simplified and re-platformed.\n4. Technical Depth & Build Understanding\nBring sufficient technical literacy to understand how capabilities are built — API design, integration patterns, event-driven flows, data contracts, and platform dependencies.\nActively engage in design reviews and sprint ceremonies to ensure product intent is correctly translated into technical solutions.\nChallenge and interrogate technical approaches where they introduce unnecessary complexity or violate architectural principles.\n5. Platform Simplification & Resilience Partnership\nServe as the product-side partner to the Principal Engineer in the platform rationalisation and simplification programme.\nIdentify capability overlaps, redundant integrations, and platform sprawl across the in scope platforms (from engagement layer to systems of processing).\nOwn the product roadmap for capability consolidation, decommissioning, and migration — balancing delivery continuity with long-term architectural health.\n6. Business Analyst Leadership\nLine manage and develop all Platform Business Analysts across COG, setting standards for requirements quality, discovery rigour, and technical alignment.\nEstablish consistent BA practices — user story structure, acceptance criteria, data mapping conventions, and integration documentation standards.\nAct as escalation point and decision-maker for requirements conflicts across platforms.\n7. Stakeholder Engagement & Backlog Management\nOwn and prioritise the cross-platform product backlog in alignment with engineering capacity, business value, and architectural direction.\nTranslate business requirements into technically precise, unambiguous specifications.\nEngage with business stakeholders, operations, and external product teams to represent the COG platform capability roadmap.\nQualifications\nExperience\n12 – 15 years of experience in defining, managing platform capabilities with ~3+ years of experience of leading capability definition, defining roadmaps, managing scope and prioritization and leading delivery from a product perspective\nDemonstrated experience across\nworking with multiple platforms\ndistributed teams present in different time-zones\nleading a team of BA’s, junior product owners while working on a platform\nTechnical Foundations\nGood understanding of integration architecture patterns — APIs (REST/SOAP/event), message brokers, ESBs, and data pipelines.\nAbility to read and interrogate technical artefacts: sequence diagrams, data flow diagrams, API contracts, ERDs, and architecture decision records.\nExperience with cloud-native platforms (Azure/AWS/GCP), containerised environments (AKS/Kubernetes), and CI/CD pipelines.\nStrong understanding of insurance or financial services claims processing systems is mandatory.\nProduct & Analysis\nProven experience as a Technical Product Owner, Lead BA, or Product Architect in a complex, multi-platform environment.\nStrong capability model thinking — able to reason about system boundaries, separation of concerns, and where functionality should and should not live.\nExperience owning cross-platform backlogs with competing priorities and stakeholder groups.\nDemonstrated ability to translate ambiguous business needs into technically actionable specifications.\nLeadership & Influence\nExperience managing or leading Business Analysts in a platform or product organisation.\nComfortable operating in a senior engineering-led environment — able to hold a position on product and architecture decisions, and negotiate effectively with technical leads.\nStrong communication and facilitation skills — able to bridge between engineering, architecture, operations, and business stakeholders without losing technical precision.\nTools\nExtensive Experience using JIRA as a tool for product capabilities management – from defining epics, user story, managing dependencies and the end to end capability lifecycle management. Cloud version experience preferred\nExtensive experience using confluence and other related tools for documentation\nHands on experience using Claude as an agent to support in the capability management – from connecting to repos, analysing code information, setting context and building out PRD’s, able to help consistency in driving BA output",
+      "employment_types": [
+        "Permanent"
+      ],
+      "expired_at": null,
+      "expires_at": "2026-12-14",
+      "first_seen_at": "2026-12-02T03:00:20+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Company: CHUBB ASIA PACIFIC PTE. LTD."
+      ],
+      "minimum_years_experience": 12,
+      "position_levels": [
+        "Middle Management"
+      ],
+      "posted_at": "2026-11-30",
+      "reopened_at": null,
+      "salary_max": 22500,
+      "salary_min": 15000,
+      "salary_period": "Monthly",
+      "skills": [
+        "Foundations",
+        "Data De-Duplication",
+        "transaction flow",
+        "Direct experience",
+        "Failure Modes",
+        "Architectural Engineering",
+        "Data Governance",
+        "technical studies",
+        "Team Leadership",
+        "claim management system",
+        "Team Management",
+        "Claims Processing",
+        "ESB",
+        "Application Integration Architecture",
+        "Cross-platform Development",
+        "Cloud Native Development"
+      ],
+      "source_job_id": "07a54e75648bd7076717073b9a8180bd",
+      "source_job_post_id": "MCF-2026-2136592",
+      "status": "active",
+      "title": "Technical Product Manager - Claims Platforms",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/technical-product-manager-claims-platforms-chubb-asia-pacific-07a54e75648bd7076717073b9a8180bd",
       "vacancies": 1
     },
     "0b430a54848dc3e6b148df52b2e29017": {
@@ -739,7 +792,7 @@
       "expired_at": null,
       "expires_at": "2026-12-06",
       "first_seen_at": "2026-11-07T16:37:13+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -1117,7 +1170,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1378,7 +1431,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1430,7 +1483,7 @@
       "expired_at": null,
       "expires_at": "2026-12-16",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -1865,7 +1918,7 @@
       "expired_at": null,
       "expires_at": "2026-12-12",
       "first_seen_at": "2026-11-15T17:05:25+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2017,7 +2070,7 @@
       "employment_types": [
         "Permanent"
       ],
-      "expired_at": null,
+      "expired_at": "2026-12-02T03:00:20+08:00",
       "expires_at": "2026-12-01",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
       "last_seen_at": "2026-11-29T18:06:40+08:00",
@@ -2054,7 +2107,7 @@
       ],
       "source_job_id": "85175ab2bf45430eae780e55d33ac507",
       "source_job_post_id": "MCF-2026-2043291",
-      "status": "active",
+      "status": "expired",
       "title": "Head of Commercial Operations, APAC",
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/head-commercial-operations-apac-chubb-asia-pacific-85175ab2bf45430eae780e55d33ac507",
       "vacancies": 1
@@ -2069,10 +2122,10 @@
       "employment_types": [
         "Permanent"
       ],
-      "expired_at": null,
+      "expired_at": "2026-12-02T03:00:20+08:00",
       "expires_at": "2026-12-02",
       "first_seen_at": "2026-11-03T17:20:08+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2102,7 +2155,7 @@
       ],
       "source_job_id": "8bb2a46d44cb7d5ffd79b2c8fae410fa",
       "source_job_post_id": "MCF-2026-1942699",
-      "status": "active",
+      "status": "expired",
       "title": "Financial Services Consulting (Non-Life Actuarial), Senior Associate / Assistant Manager",
       "url": "https://www.mycareersfuture.gov.sg/job/consulting/financial-services-consulting-senior-associate-assistant-manager-kpmg-services-8bb2a46d44cb7d5ffd79b2c8fae410fa",
       "vacancies": 5
@@ -2275,7 +2328,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-09-26T15:26:12+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -2488,7 +2541,7 @@
       "expired_at": null,
       "expires_at": "2026-12-25",
       "first_seen_at": "2026-11-25T19:03:54+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -2541,7 +2594,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -2700,7 +2753,7 @@
         "Permanent",
         "Full Time"
       ],
-      "expired_at": null,
+      "expired_at": "2026-12-02T03:00:20+08:00",
       "expires_at": "2026-11-30",
       "first_seen_at": "2026-09-12T15:03:54+08:00",
       "last_seen_at": "2026-11-29T18:06:40+08:00",
@@ -2741,7 +2794,7 @@
       ],
       "source_job_id": "b0b80ae85ce80ec787a77f42ea063a5e",
       "source_job_post_id": "MCF-2026-1606215",
-      "status": "active",
+      "status": "expired",
       "title": "Lead Pricing Actuary (Regional)",
       "url": "https://www.mycareersfuture.gov.sg/job/consulting/lead-pricing-actuary-randstad-b0b80ae85ce80ec787a77f42ea063a5e",
       "vacancies": 1
@@ -3164,7 +3217,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3273,7 +3326,7 @@
       "expired_at": null,
       "expires_at": "2026-12-18",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3732,7 +3785,7 @@
       "expired_at": null,
       "expires_at": "2026-12-06",
       "first_seen_at": "2026-11-07T16:37:13+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4041,7 +4094,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4093,7 +4146,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4354,7 +4407,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-11-29T18:06:40+08:00",
+      "last_seen_at": "2026-12-02T03:00:20+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4926,6 +4979,17 @@
       "fetched": 57,
       "matching": 17,
       "new": 0,
+      "reopened": 0,
+      "status": "success"
+    },
+    {
+      "active": 15,
+      "checked_at": "2026-12-02T03:00:20+08:00",
+      "data_changed": true,
+      "expired": 3,
+      "fetched": 61,
+      "matching": 16,
+      "new": 1,
       "reopened": 0,
       "status": "success"
     }
