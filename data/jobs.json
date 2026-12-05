@@ -1,5 +1,5 @@
 {
-  "data_changed_at": "2026-12-02T03:00:20+08:00",
+  "data_changed_at": "2026-12-05T18:27:34+08:00",
   "jobs": {
     "00f759a2f953e575f257bdf3b069dfbb": {
       "categories": [
@@ -224,7 +224,7 @@
       "expired_at": null,
       "expires_at": "2026-12-14",
       "first_seen_at": "2026-12-02T03:00:20+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: CHUBB ASIA PACIFIC PTE. LTD."
@@ -792,7 +792,7 @@
       "expired_at": null,
       "expires_at": "2026-12-06",
       "first_seen_at": "2026-11-07T16:37:13+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -1170,7 +1170,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1431,7 +1431,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1483,7 +1483,7 @@
       "expired_at": null,
       "expires_at": "2026-12-16",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -1918,7 +1918,7 @@
       "expired_at": null,
       "expires_at": "2026-12-12",
       "first_seen_at": "2026-11-15T17:05:25+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2264,6 +2264,66 @@
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/associate-ai-engineer-zurich-insurance-company-8c7d83be244ffb133cd5c27b32ccd18b",
       "vacancies": 1
     },
+    "91af434ff2f7f95412d8486bc8c3245b": {
+      "categories": [
+        "Banking and Finance",
+        "Consulting",
+        "Insurance",
+        "Risk Management"
+      ],
+      "company": "RANDSTAD PTE. LIMITED",
+      "company_uen": "199304055W",
+      "description": "About the company\nA general insurance organisation with operations in Singapore and across the Asia Pacific region.\nAbout the job\nTake hands-on ownership of regional reserving where your technical valuations directly underpin statutory solvency, group reporting, and risk governance.\nExecute quarterly reserving and solvency valuations across Asia Pacific P&C insurance portfolios.\nDeliver timely Singapore statutory filings, local and US GAAP results, and IFRS 17 reporting outputs under tight deadlines.\nPrepare annual valuation reviews, Financial Condition Reports, ORSA, stress testing, and Board or Risk committee packs.\nSupport budget loss ratio exercises, portfolio deep dives, and disciplined reserving workflows across evolving processes.\nAbout the manager/team\nYou will sit within the Singapore actuarial function, partnering closely with senior actuarial leadership and cross-functional stakeholders across regional reporting cycles.\nSkills and experience required\nAt least 5 years of hands-on general insurance actuarial reserving experience across commercial and long-tail lines.\nDegree in Actuarial Science, with progress towards or completion of professional actuarial qualifications.\nProven track record delivering Singapore statutory, local or US GAAP, IFRS 17, and ORSA or FCR reporting cycles.\nProficient in actuarial reserving software, Excel, VBA, and SQL, working independently to meet tight reporting deadlines.\nTo apply online please use the 'apply' function, alternatively you may contact\nLynette Lim.\n(EA: 94C3609/ R1435181 )",
+      "employment_types": [
+        "Permanent",
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-03",
+      "first_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 5,
+      "position_levels": [
+        "Professional"
+      ],
+      "posted_at": "2026-12-04",
+      "reopened_at": null,
+      "salary_max": 14000,
+      "salary_min": 12000,
+      "salary_period": "Monthly",
+      "skills": [
+        "Local Government",
+        "Microsoft Excel",
+        "Analytical Thinking",
+        "Valuation",
+        "Mergers",
+        "Reinsurance",
+        "Problem Solving",
+        "VBA",
+        "Risk Management",
+        "Local GAAP",
+        "SQL",
+        "Actuarial Science",
+        "Actuaries",
+        "Valuation Conclusion and Reporting",
+        "Actuarial qualifications",
+        "Stress Testing",
+        "Statutory Reporting",
+        "US GAAP",
+        "Able To Work Independently",
+        "Financial Reporting"
+      ],
+      "source_job_id": "91af434ff2f7f95412d8486bc8c3245b",
+      "source_job_post_id": "MCF-2026-2169191",
+      "status": "active",
+      "title": "Senior Actuarial Analyst (APAC)",
+      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/senior-actuarial-analyst-randstad-91af434ff2f7f95412d8486bc8c3245b",
+      "vacancies": 1
+    },
     "9258070e171f6719e83d75f58871dc4b": {
       "categories": [
         "Consulting",
@@ -2328,7 +2388,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-09-26T15:26:12+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -2541,7 +2601,7 @@
       "expired_at": null,
       "expires_at": "2026-12-25",
       "first_seen_at": "2026-11-25T19:03:54+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -2580,6 +2640,52 @@
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/lead-uiux-product-designer-zurich-insurance-company-a13175eda2ea58519f238f09f296b466",
       "vacancies": 1
     },
+    "a3151d1747f28c9f13f31f249dfe6003": {
+      "categories": [
+        "Insurance"
+      ],
+      "company": "MORGAN MCKINLEY PTE. LTD.",
+      "company_uen": "200503018E",
+      "description": "Morgan McKinley is seeking a Senior Actuarial Analyst (IFRS17) for a 12 month contract assignment with a possibility to extend or to go perm!\nResponsibilities:\nStrengthen internal controls to ensure compliance with IFRS 17 requirements and enhance financial accuracy.\nParticipate in UAT processes to validate product launches and model modifications\nPerform detailed analyses to improve the quality and reliability of IFRS 17 results.\nCollaborate with cross-departmental teams to streamline workflows and enhance operational efficiency.\nEnsure timely execution of tasks related to financial reporting and control improvements.\nRequirements:\nBachelor's Degree or equivalent\nWith 5 years of relevant experience in finance or actuarial studies with practical knowledge of IFRS 17 and several years of experience in the life insurance sector.\nStrong analytical mindset with a demonstrated ability to quickly grasp new financial and technical concepts.\nProven track record in delivering accurate analyses and insightful commentaries.\nExceptional communication skills, both written and verbal, with the ability to work effectively across international and remote teams.\nSelf-motivated, adaptable, and capable of managing competing priorities and tight deadlines.\nProficient in Microsoft Office applications (Excel, PowerPoint, Word), SQL, Python Script, and Prophet Coding, with expertise in crafting clear reports and presentations.\nInterested candidates may apply through the application system or send it to sg-rscontracting@morganmckinley.com. Shortlisted candidates will be notified.\nBy sending us your personal data and curriculum vitae (CV), you are deemed to consent to Morgan Mckinley Pte Ltd and its affiliates to collect, use and disclose your personal data for the purposes set out in the Privacy Policy available at https://www.morganmckinley.com/sg/privacy-policy. You acknowledge that you have read, understood, and agree with the Privacy Policy.\nMorgan McKinley Pte Ltd\nKoh Boon Sien\nEA Licence No: 11C5502\nEA Registration No. R1110345",
+      "employment_types": [
+        "Contract"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-03",
+      "first_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "location": "Islandwide",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 5,
+      "position_levels": [
+        "Professional"
+      ],
+      "posted_at": "2026-12-04",
+      "reopened_at": null,
+      "salary_max": 10000,
+      "salary_min": 8500,
+      "salary_period": "Monthly",
+      "skills": [
+        "Project Team Management",
+        "internal control requirements",
+        "Microsoft Office",
+        "Microsoft Excel",
+        "Managing Deadlines",
+        "Financial Concepts",
+        "Cross-functional Coordination",
+        "Internal Controls",
+        "Python",
+        "Uat Testing"
+      ],
+      "source_job_id": "a3151d1747f28c9f13f31f249dfe6003",
+      "source_job_post_id": "MCF-2026-2163648",
+      "status": "active",
+      "title": "Senior Actuarial Analyst (IFRS17 - Life Insurance) - 12 Months Contract - Up to SGD10k",
+      "url": "https://www.mycareersfuture.gov.sg/job/insurance/senior-actuarial-analyst-12-months-contract-sgd10k-morgan-mckinley-a3151d1747f28c9f13f31f249dfe6003",
+      "vacancies": 1
+    },
     "a473b37fd9e110925584125fa2f1c012": {
       "categories": [
         "Admin / Secretarial",
@@ -2594,7 +2700,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3152,6 +3258,56 @@
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/actuarial-analsyst-jk-recruitment-services-c936750f7b5610392ab61b60e3c86dbe",
       "vacancies": 1
     },
+    "c98674ba8cec83388bd03ac27f21cd80": {
+      "categories": [
+        "Insurance"
+      ],
+      "company": "MORGAN MCKINLEY PTE. LTD.",
+      "company_uen": "200503018E",
+      "description": "Morgan McKinley is hiring an Actuarial Analyst for 6 months contract with a potential to go perm.\nResponsibilities:\nResponsible for supporting experience monitoring, assumption setting, impact testing, and Universal Life Fund management to meet business needs\nAssist in the preparation and delivery of monthly and quarterly management information for internal stakeholders\nContribute to ad-hoc actuarial projects and the onboarding of new products\nCollaborate with group office and external actuarial consultants to ensure compliance with HSBC guidelines and statutory regulations\nQualifications:\nBachelor's degree in Statistics, Mathematics, or a related field\nMinimum of 2 years of actuarial experience; good analytics and problem solving skills\nStrong written and spoken communication skills\nProactive, able to work independently, and collaborate effectively with cross-functional teams\nTechnical proficiency in SQL/Python and/or Prophet is advantageous\nInterested candidates may apply through the application system or send it to sg-rscontracting@morganmckinley.com. Shortlisted candidates will be notified.\nBy sending us your personal data and curriculum vitae (CV), you are deemed to consent to Morgan Mckinley Pte Ltd and its affiliates to collect, use and disclose your personal data for the purposes set out in the Privacy Policy available at https://www.morganmckinley.com/sg/privacy-policy. You acknowledge that you have read, understood, and agree with the Privacy Policy.\nMorgan McKinley Pte Ltd\nKoh Boon Sien\nEA Licence No: 11C5502\nEA Registration No. R1110345",
+      "employment_types": [
+        "Contract",
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-03",
+      "first_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "location": "Islandwide",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 2,
+      "position_levels": [
+        "Junior Executive"
+      ],
+      "posted_at": "2026-12-04",
+      "reopened_at": null,
+      "salary_max": 6000,
+      "salary_min": 4500,
+      "salary_period": "Monthly",
+      "skills": [
+        "Negotiation",
+        "Liaising with cross functional teams",
+        "Microsoft Office",
+        "Microsoft Excel",
+        "Prophet",
+        "Mathematics",
+        "Written Communication",
+        "Actuarial Consulting",
+        "Analytical and Problem-Solving Skills",
+        "Actuarial qualifications",
+        "Statistics",
+        "Writing Skills",
+        "Able To Work Independently"
+      ],
+      "source_job_id": "c98674ba8cec83388bd03ac27f21cd80",
+      "source_job_post_id": "MCF-2026-2163630",
+      "status": "active",
+      "title": "Actuarial Analyst - 6 Months Contract - up to SGD6k",
+      "url": "https://www.mycareersfuture.gov.sg/job/insurance/actuarial-analyst-6-months-contract-sgd6k-morgan-mckinley-c98674ba8cec83388bd03ac27f21cd80",
+      "vacancies": 1
+    },
     "cb5db5a59c5f8987add45004b211c654": {
       "categories": [
         "Insurance"
@@ -3217,7 +3373,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3326,7 +3482,7 @@
       "expired_at": null,
       "expires_at": "2026-12-18",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3512,6 +3668,54 @@
       "title": "Senior Actuarial Analyst",
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/senior-actuarial-analyst-snapfind-talent-solutions-d5c5e9496fae90ed4fd3323e6c39ba38",
       "vacancies": 1
+    },
+    "d81a1363623b44e97318e207e7ac61dc": {
+      "categories": [
+        "Insurance"
+      ],
+      "company": "RAFFLES HEALTH INSURANCE PTE. LTD.",
+      "company_uen": "200413569G",
+      "description": "Key Responsibilities\nParticipate in the end-to-end product development cycle for group and individual insurance products\nPerform pricing and profitability analysis, including assumption setting and financial modelling\nPrepare and submit product filings to regulators, ensuring compliance with relevant guidelines\nDevelop and review benefit illustrations and product documentation\nSupport product implementation, including system setup and cross-functional coordination\nConduct product reviews and experience studies to monitor performance and recommend improvements\nPrepare management reports and analysis to support strategic decision-making\nRequirements\nBachelor’s Degree in Actuarial Science, Mathematics, Statistics, or related discipline\nGood progress in professional actuarial examinations\n2–5 years of relevant experience in actuarial/product development within the insurance industry\nStrong analytical and problem-solving skills with high attention to detail\nSelf-motivated, proactive, and able to work independently as well as in a team\nGood communication and stakeholder management skills\nProficient in MS Office applications (especially Excel); knowledge of actuarial modelling tools is an added advantage",
+      "employment_types": [
+        "Permanent",
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-02",
+      "first_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 2,
+      "position_levels": [
+        "Senior Executive"
+      ],
+      "posted_at": "2026-12-03",
+      "reopened_at": null,
+      "salary_max": 5800,
+      "salary_min": 3000,
+      "salary_period": "Monthly",
+      "skills": [
+        "Group Insurance",
+        "Mathematics",
+        "scientific discipline",
+        "Actuarial Science",
+        "Analytical and Problem-Solving Skills",
+        "New Product Implementations",
+        "Actuarial qualifications",
+        "Statistics",
+        "Stakeholder Management",
+        "Able To Work Independently",
+        "Insurance industry"
+      ],
+      "source_job_id": "d81a1363623b44e97318e207e7ac61dc",
+      "source_job_post_id": "MCF-2026-0944056",
+      "status": "active",
+      "title": "Senior/Executive (Actuarial - Product Development)",
+      "url": "https://www.mycareersfuture.gov.sg/job/insurance/seniorexecutive-raffles-health-insurance-d81a1363623b44e97318e207e7ac61dc",
+      "vacancies": 5
     },
     "d9678e2ab61923d9a5bc02fe6c74419b": {
       "categories": [
@@ -3785,7 +3989,7 @@
       "expired_at": null,
       "expires_at": "2026-12-06",
       "first_seen_at": "2026-11-07T16:37:13+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4094,7 +4298,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4146,7 +4350,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4183,6 +4387,59 @@
       "status": "active",
       "title": "Strategic Broker Relationship Manager",
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/strategic-broker-relationship-manager-zurich-insurance-company-f11c3f7fccc3655a73b6375edb111125",
+      "vacancies": 1
+    },
+    "f1989146cf02113e0a76a1b00b91cdaf": {
+      "categories": [
+        "Information Technology",
+        "Insurance"
+      ],
+      "company": "ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)",
+      "company_uen": "T08FC7171K",
+      "description": "The Opportunity\nJoin Zurich Singapore’s Transformation team as a Full Stack Engineer and help modernise how our core insurance systems connect to the tools people use every day. You’ll build across backend services, APIs, data integrations and user interfaces, taking features from technical design through testing, release and production support.\nYou’ll work with business and technology teams to connect legacy platforms with modern applications and improve workflows across underwriting, claims and other insurance operations.\nYour Role\nConnect core insurance systems to modern applications. Build and test integrations with legacy platforms. Work with system specialists to understand constraints and document how each integration can be maintained.\nEngineer reliable backend services. Design and build APIs, business logic and data integrations. Define clear API contracts and handle validation, data mapping, transaction integrity and failures.\nDeliver usable front-end features. Build accessible web interfaces and workflow features such as forms, work queues and exception handling. Connect them to backend services and work with product and design colleagues to make them easy to use.\nBuild in quality and security. Write automated unit, API and integration tests. Apply authentication, authorisation and audit logging, and work with QA and business users to resolve issues found during testing.\nShip and support production releases. Partner with DevOps and support teams on CI/CD, deployment, monitoring and incident diagnosis. Fix defects during stabilisation and leave usable runbooks and documentation.\nOwn implementation within agreed architecture. Work with the Tech Lead on design trade-offs and follow agreed standards. Own the implementation and quality of your work; the Tech Lead sets technical direction.\nShare what works. Contribute reusable components, review code and coach colleagues. Explain risks and dependencies early so the team can act on them.\nYour Skills and Experience\nFull-stack delivery. Experience shipping and supporting enterprise applications in production, with strong backend engineering skills and the ability to build front-end features independently.\nBackend engineering. Strong experience with Java and Spring Boot or a comparable backend stack. Practical experience with REST APIs, service integration and API contracts. Knowledge of Python, Fast API, job scheduling, streaming and batch processes, and data processing.\nFront-end engineering. Experience building modern web applications with React and JavaScript or TypeScript, or a comparable framework.\nData and integration. Working knowledge of SQL, relational databases, data mapping and error handling across system boundaries.\nProduction engineering. Experience with automated testing, Git, CI/CD and cloud delivery on Azure, AWS or equivalent, plus practical experience monitoring and troubleshooting live services.\nSecure delivery. Working knowledge of authentication, authorisation and secure handling of sensitive data. Ability to explain technical decisions to business and technology partners.\nHelpful, not essential. Experience integrating legacy or core platforms, working in insurance or another regulated industry, or integrating AI-enabled services into business workflows.\nThe Mindset We Value\nOwnership. Follow through from design to release and help resolve problems after go-live.\nPragmatism. Choose the simplest design that meets the need and is maintainable by the next engineer.\nEngineering integrity. Raise risks early, protect sensitive data and be clear about what has and has not been tested.\nCollaboration. Share knowledge openly, invite challenge and work constructively with business colleagues and delivery partners.\nWhy Join Us\nYou will help modernise how Zurich connects its core insurance systems to the tools people use every day. You will stay close to the code, see your work through to production and apply what you learn across underwriting, claims and other business areas.",
+      "employment_types": [
+        "Permanent"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-02",
+      "first_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
+      ],
+      "minimum_years_experience": 5,
+      "position_levels": [
+        "Professional"
+      ],
+      "posted_at": "2026-12-03",
+      "reopened_at": null,
+      "salary_max": 12500,
+      "salary_min": 8000,
+      "salary_period": "Monthly",
+      "skills": [
+        "Data Mapping",
+        "Stream Processing",
+        "Job Scheduling",
+        "Systems Integration",
+        "Front-end Development",
+        "Cleaning Validation",
+        "Workflow Development",
+        "Spring Boot",
+        "Experience With Insurance Sector",
+        "Business Logic",
+        "Service Integration",
+        "Front-End Engineering and Design",
+        "Engineering Skills",
+        "Software Integration Testing",
+        "Backend Development",
+        "React.js"
+      ],
+      "source_job_id": "f1989146cf02113e0a76a1b00b91cdaf",
+      "source_job_post_id": "MCF-2026-2158752",
+      "status": "active",
+      "title": "Full Stack Engineer",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/full-stack-engineer-zurich-insurance-company-f1989146cf02113e0a76a1b00b91cdaf",
       "vacancies": 1
     },
     "f3eb15a841b66ece6701d53f9e38f57a": {
@@ -4288,6 +4545,58 @@
       "status": "expired",
       "title": "Actuarial Pricing Manager (Life Insurance / $8K) [ID 710569]",
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/actuarial-pricing-manager-id-710569-persol-singapore-f58ae7f14f8b6aeb031e331816278490",
+      "vacancies": 1
+    },
+    "f6a25dcf6c8a8d6b318710000f7e7032": {
+      "categories": [
+        "Insurance"
+      ],
+      "company": "PACIFIC LIFE RE SERVICES SINGAPORE PTE. LIMITED",
+      "company_uen": "202028081H",
+      "description": "Role Overview\nWorks as part of the Pricing team, providing support to more senior actuarial colleagues across a range of Pricing activities ensuring we are able to win and maintain profitable business.\nRole Responsibilities\n· Supports senior actuarial colleagues with activities, including reinsurance quotations, within the Pricing team by processing, analyzing, interpreting data and conducting research as well as having a good understanding of the context of the task we are trying to solve, and making related recommendations\n· Appropriately documents relevant considerations (including in pricing papers) with demonstration of thought processes under the guidance from senior colleagues\n· Assists in conducting experience reviews for in-force treaties including collating data, analysis and result documentation\n· Suggests and supports the wider Pricing team with improvements across processes, tools, models and documentation including challenging current practices\n· Communicates effectively, ensuring appropriate stakeholder management within the Pricing team including providing updates at the appropriate time\n· Develops internal relationships within and across teams.\n· Has a good understanding of the markets that the business operates in.\nSkills &Experience\n· 5 - 10 years of working experience in the (re)insurance industry with significant experience in Pricing or Valuation\n· Nearly/ Early qualified fellowship of a professional actuarial body\n· Experience of using Prophet, MoSes, Tyche or similar modelling platforms\n· Good analytical skills and a demonstrable ability to plan, prioritise workloads and deliver tasks on time.\n· Excellent written and verbal communication skills, and the ability to build and manage relationships with stakeholders in Actuarial and non-Actuarial teams.\n· Advanced understanding of Microsoft Excel and Word.",
+      "employment_types": [
+        "Permanent"
+      ],
+      "expired_at": null,
+      "expires_at": "2026-12-17",
+      "first_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: Actuary"
+      ],
+      "minimum_years_experience": 6,
+      "position_levels": [
+        "Professional"
+      ],
+      "posted_at": "2026-12-03",
+      "reopened_at": null,
+      "salary_max": 16000,
+      "salary_min": 10000,
+      "salary_period": "Monthly",
+      "skills": [
+        "Communication",
+        "Market Environment",
+        "System Updates",
+        "Reinsurance",
+        "Problem Analysis",
+        "Actuarial Support",
+        "Documentation",
+        "Presentation to Senior Management",
+        "Contract Review",
+        "Data Analysis and Interpretation",
+        "Collaborate With Internal Team",
+        "Pricing Development",
+        "Analysis Documentation",
+        "Developing Skills",
+        "Tools Software",
+        "collating statistics"
+      ],
+      "source_job_id": "f6a25dcf6c8a8d6b318710000f7e7032",
+      "source_job_post_id": "MCF-2026-2156424",
+      "status": "active",
+      "title": "Pricing Actuary",
+      "url": "https://www.mycareersfuture.gov.sg/job/insurance/pricing-actuary-pacific-life-re-services-singapore-f6a25dcf6c8a8d6b318710000f7e7032",
       "vacancies": 1
     },
     "f9b2405022f50c11ee077b55359a8eb2": {
@@ -4407,7 +4716,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-03T08:13:07+08:00",
+      "last_seen_at": "2026-12-05T18:27:34+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -5001,6 +5310,17 @@
       "fetched": 59,
       "matching": 15,
       "new": 0,
+      "reopened": 0,
+      "status": "success"
+    },
+    {
+      "active": 21,
+      "checked_at": "2026-12-05T18:27:34+08:00",
+      "data_changed": true,
+      "expired": 0,
+      "fetched": 68,
+      "matching": 21,
+      "new": 6,
       "reopened": 0,
       "status": "success"
     }
