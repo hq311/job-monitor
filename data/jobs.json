@@ -1,5 +1,5 @@
 {
-  "data_changed_at": "2026-12-05T18:27:34+08:00",
+  "data_changed_at": "2026-12-07T19:17:10+08:00",
   "jobs": {
     "00f759a2f953e575f257bdf3b069dfbb": {
       "categories": [
@@ -224,7 +224,7 @@
       "expired_at": null,
       "expires_at": "2026-12-14",
       "first_seen_at": "2026-12-02T03:00:20+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: CHUBB ASIA PACIFIC PTE. LTD."
@@ -514,6 +514,58 @@
       "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/actuarial-assistant-hsbc-life-10e3cd4cb4629e082572a715cc9e2443",
       "vacancies": 1
     },
+    "1765115b02268a4120dc24ceb51f77cd": {
+      "categories": [
+        "Insurance"
+      ],
+      "company": "ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)",
+      "company_uen": "T08FC7171K",
+      "description": "The Opportunity\nWeare looking for a hands-on AI Engineer who can turn business problems into secure, reliable and scalable digital solutions. You will design, build, ship and continuously improve AI-enabled products that integrate with enterprise data, APIs and operational systems.\nThis role suits a practical builder with the right mindset and attitude: curious, accountable, collaborative and comfortable owning delivery from early discovery through production. You will work closely with business, product, data and technology colleagues, engaging directly with business stakeholders and end users to shape requirements, resolve open questions and validate that solutions work in practice, while helping strengthen the engineering practices of a growing AI team.\nYour Role\nLead engineering squads to translate business requirements into technical design specifications, implement and test solutions, and build end to end agentic workflows that reliably solve for real business problems\nPartner directly with the business. Work hands-on with business stakeholders and end users to gather and refine requirements, clarify open points and assumptions, and test solutions with them (including user acceptance testing) so what you deliver meets real needs.\nDesign applied AI architectures. Design and build production grade LLM applications, AI agents, harnesses, AI Agent Orchestrations and API-based integrations using fit-for-purpose patterns.\nIntegrate the digital stack. Integrate models and AI services with legacy enterprise platforms, data sources, workflow systems, user interfaces and upstream or downstream applications.\nEngineer for trust. Design and implement automated testing, evaluation, monitoring, guardrails, security controls, human review and fallback paths to manage accuracy and failure modes.\nOperate what you build. Monitor performance, reliability, latency and cost; troubleshoot issues and improve solutions after deployment.\nStrengthen delivery practices. Contribute to code reviews, CI/CD, infrastructure-as-code, technical documentation and reusable engineering patterns.\nCollaborate and uplift the team. Explain technical trade-offs clearly, support less-experienced engineers and work constructively across business and technology teams.\nYour Skills and Experience\n5-8 years of hands-on software, data or AI engineering experience, including demonstrable delivery of digital products or platforms into production.\nStrong Python engineering skills and experience developing maintainable APIs and services for synchronous and asynchronous workflows, including monitoring and debugging.\nPractical experience delivering GenAI or LLM solutions, such as RAG pipelines, AI agents, document intelligence or workflow automation.\nExperience with orchestration and harnessing frameworks such as Langchain, Pydantic AI or equivalent.\nUnderstanding of retrieval design, embeddings, vector databases and search quality, including chunking, metadata, hybrid search or reranking.\nExperience with cloud-native delivery on Azure or AWS using containers, CI/CD and infrastructure-as-code solutions.\nWorking knowledge of SQL and NoSQL databases, application monitoring, automated testing and version control.\nUnderstanding of privacy, security, data governance and responsible AI considerations in an enterprise environment.\nStrong problem-solving and communication skills, with the ability to translate business needs and architectural trade-offs into practical delivery decisions, and experience working directly with non-technical stakeholders, from requirements workshops through to user testing.\nThe Mindset We Value\nBuilder mentality. You prefer working software and measurable outcomes over purely conceptual designs.\nOwnership. You follow through from problem definition to deployment, adoption and continuous improvement.\nPragmatism. You select the simplest fit-for-purpose approach and know when conventional software or human review is more appropriate than AI.\nLearning agility. You keep pace with a rapidly evolving AI landscape without chasing tools for their own sake.\nCollaboration. You go straight to the business and users to understand problems first-hand, seek feedback, communicate openly and help the wider team succeed.\nResilience. You are comfortable navigating ambiguity, production issues and changing priorities with a constructive attitude.\nWhy Join Us\nYou will have meaningful ownership of applied AI solutions and the opportunity to shape how they are engineered and operated in a complex enterprise environment. The role combines hands-on building, real business problems and close collaboration with a developing team that is moving from experimentation towards production-grade delivery.",
+      "employment_types": [
+        "Permanent"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-06",
+      "first_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
+      ],
+      "minimum_years_experience": 5,
+      "position_levels": [
+        "Professional"
+      ],
+      "posted_at": "2026-12-07",
+      "reopened_at": null,
+      "salary_max": 20000,
+      "salary_min": 12000,
+      "salary_period": "Monthly",
+      "skills": [
+        "Business Understanding",
+        "Workflow Automation",
+        "Vector Search",
+        "AI Agents",
+        "Demonstrate resilience",
+        "Security",
+        "Collaboration",
+        "Agent Orchestration",
+        "Application Monitoring",
+        "Data Governance",
+        "NoSQL",
+        "LangChain",
+        "Embedding",
+        "integrated workflow",
+        "Business Solution Architecture",
+        "Cloud Native Development"
+      ],
+      "source_job_id": "1765115b02268a4120dc24ceb51f77cd",
+      "source_job_post_id": "MCF-2026-2177010",
+      "status": "active",
+      "title": "Senior AI Engineer",
+      "url": "https://www.mycareersfuture.gov.sg/job/insurance/senior-ai-engineer-zurich-insurance-company-1765115b02268a4120dc24ceb51f77cd",
+      "vacancies": 1
+    },
     "18fb1ad0e2c626070d2ce40e3930c7f0": {
       "categories": [
         "Insurance"
@@ -789,7 +841,7 @@
         "Permanent",
         "Full Time"
       ],
-      "expired_at": null,
+      "expired_at": "2026-12-07T19:17:10+08:00",
       "expires_at": "2026-12-06",
       "first_seen_at": "2026-11-07T16:37:13+08:00",
       "last_seen_at": "2026-12-05T18:27:34+08:00",
@@ -826,7 +878,7 @@
       ],
       "source_job_id": "3a17b6e6f1216a201f218f42514eec44",
       "source_job_post_id": "MCF-2026-1971583",
-      "status": "active",
+      "status": "expired",
       "title": "Actuarial Life Insurance (Financial Services) Senior Consultant, Risk Consulting",
       "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/actuarial-life-insurance-senior-consultant-risk-consulting-ernst-young-advisory-3a17b6e6f1216a201f218f42514eec44",
       "vacancies": 3
@@ -1170,7 +1222,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1431,7 +1483,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1483,7 +1535,7 @@
       "expired_at": null,
       "expires_at": "2026-12-16",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -1918,7 +1970,7 @@
       "expired_at": null,
       "expires_at": "2026-12-12",
       "first_seen_at": "2026-11-15T17:05:25+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2281,7 +2333,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2388,7 +2440,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-09-26T15:26:12+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -2601,7 +2653,7 @@
       "expired_at": null,
       "expires_at": "2026-12-25",
       "first_seen_at": "2026-11-25T19:03:54+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -2653,7 +2705,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2700,7 +2752,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3272,7 +3324,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -3373,7 +3425,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3482,7 +3534,7 @@
       "expired_at": null,
       "expires_at": "2026-12-18",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3669,6 +3721,58 @@
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/senior-actuarial-analyst-snapfind-talent-solutions-d5c5e9496fae90ed4fd3323e6c39ba38",
       "vacancies": 1
     },
+    "d756ec8e455ceec1aa4387cbd369c1a2": {
+      "categories": [
+        "Insurance"
+      ],
+      "company": "ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)",
+      "company_uen": "T08FC7171K",
+      "description": "The Opportunity\nWeare looking for a hands-on AI Engineer who can turn business problems into secure, reliable and scalable digital solutions. You will design, build, ship and continuously improve AI-enabled products that integrate with enterprise data, APIs and operational systems.\nThis role suits a practical builder with the right mindset and attitude: curious, accountable, collaborative and comfortable owning delivery from early discovery through production. You will work closely with business, product, data and technology colleagues, engaging directly with business stakeholders and end users to shape requirements, resolve open questions and validate that solutions work in practice, while helping strengthen the engineering practices of a growing AI team.\nYour Role\nLead engineering squads to translate business requirements into technical design specifications, implement and test solutions, and build end to end agentic workflows that reliably solve for real business problems\nPartner directly with the business. Work hands-on with business stakeholders and end users to gather and refine requirements, clarify open points and assumptions, and test solutions with them (including user acceptance testing) so what you deliver meets real needs.\nDesign applied AI architectures. Design and build production grade LLM applications, AI agents, harnesses, AI Agent Orchestrations and API-based integrations using fit-for-purpose patterns.\nIntegrate the digital stack. Integrate models and AI services with legacy enterprise platforms, data sources, workflow systems, user interfaces and upstream or downstream applications.\nEngineer for trust. Design and implement automated testing, evaluation, monitoring, guardrails, security controls, human review and fallback paths to manage accuracy and failure modes.\nOperate what you build. Monitor performance, reliability, latency and cost; troubleshoot issues and improve solutions after deployment.\nStrengthen delivery practices. Contribute to code reviews, CI/CD, infrastructure-as-code, technical documentation and reusable engineering patterns.\nCollaborate and uplift the team. Explain technical trade-offs clearly, support less-experienced engineers and work constructively across business and technology teams.\nYour Skills and Experience\n5-8 years of hands-on software, data or AI engineering experience, including demonstrable delivery of digital products or platforms into production.\nStrong Python engineering skills and experience developing maintainable APIs and services for synchronous and asynchronous workflows, including monitoring and debugging.\nPractical experience delivering GenAI or LLM solutions, such as RAG pipelines, AI agents, document intelligence or workflow automation.\nExperience with orchestration and harnessing frameworks such as Langchain, Pydantic AI or equivalent.\nUnderstanding of retrieval design, embeddings, vector databases and search quality, including chunking, metadata, hybrid search or reranking.\nExperience with cloud-native delivery on Azure or AWS using containers, CI/CD and infrastructure-as-code solutions.\nWorking knowledge of SQL and NoSQL databases, application monitoring, automated testing and version control.\nUnderstanding of privacy, security, data governance and responsible AI considerations in an enterprise environment.\nStrong problem-solving and communication skills, with the ability to translate business needs and architectural trade-offs into practical delivery decisions, and experience working directly with non-technical stakeholders, from requirements workshops through to user testing.\nThe Mindset We Value\nBuilder mentality. You prefer working software and measurable outcomes over purely conceptual designs.\nOwnership. You follow through from problem definition to deployment, adoption and continuous improvement.\nPragmatism. You select the simplest fit-for-purpose approach and know when conventional software or human review is more appropriate than AI.\nLearning agility. You keep pace with a rapidly evolving AI landscape without chasing tools for their own sake.\nCollaboration. You go straight to the business and users to understand problems first-hand, seek feedback, communicate openly and help the wider team succeed.\nResilience. You are comfortable navigating ambiguity, production issues and changing priorities with a constructive attitude.\nWhy Join Us\nYou will have meaningful ownership of applied AI solutions and the opportunity to shape how they are engineered and operated in a complex enterprise environment. The role combines hands-on building, real business problems and close collaboration with a developing team that is moving from experimentation towards production-grade delivery.",
+      "employment_types": [
+        "Permanent"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-06",
+      "first_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
+      ],
+      "minimum_years_experience": 5,
+      "position_levels": [
+        "Professional"
+      ],
+      "posted_at": "2026-12-07",
+      "reopened_at": null,
+      "salary_max": 16600,
+      "salary_min": 11000,
+      "salary_period": "Monthly",
+      "skills": [
+        "Business Understanding",
+        "Workflow Automation",
+        "Vector Search",
+        "AI Agents",
+        "Demonstrate resilience",
+        "Security",
+        "Collaboration",
+        "Agent Orchestration",
+        "Application Monitoring",
+        "Data Governance",
+        "NoSQL",
+        "LangChain",
+        "Embedding",
+        "integrated workflow",
+        "Business Solution Architecture",
+        "Cloud Native Development"
+      ],
+      "source_job_id": "d756ec8e455ceec1aa4387cbd369c1a2",
+      "source_job_post_id": "MCF-2026-2175814",
+      "status": "active",
+      "title": "Senior AI Engineer",
+      "url": "https://www.mycareersfuture.gov.sg/job/insurance/senior-ai-engineer-zurich-insurance-company-d756ec8e455ceec1aa4387cbd369c1a2",
+      "vacancies": 1
+    },
     "d81a1363623b44e97318e207e7ac61dc": {
       "categories": [
         "Insurance"
@@ -3683,7 +3787,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3986,7 +4090,7 @@
       "employment_types": [
         "Contract"
       ],
-      "expired_at": null,
+      "expired_at": "2026-12-07T19:17:10+08:00",
       "expires_at": "2026-12-06",
       "first_seen_at": "2026-11-07T16:37:13+08:00",
       "last_seen_at": "2026-12-05T18:27:34+08:00",
@@ -4023,7 +4127,7 @@
       ],
       "source_job_id": "e772eb42015065e46bbd9f744f1b7b20",
       "source_job_post_id": "MCF-2026-1975215",
-      "status": "active",
+      "status": "expired",
       "title": "Senior Compliance Specialist (12-month contract)",
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/senior-compliance-specialist-zurich-insurance-company-e772eb42015065e46bbd9f744f1b7b20",
       "vacancies": 1
@@ -4298,7 +4402,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4350,7 +4454,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4403,7 +4507,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4560,7 +4664,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -4716,7 +4820,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-05T18:27:34+08:00",
+      "last_seen_at": "2026-12-07T19:17:10+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -5321,6 +5425,17 @@
       "fetched": 68,
       "matching": 21,
       "new": 6,
+      "reopened": 0,
+      "status": "success"
+    },
+    {
+      "active": 21,
+      "checked_at": "2026-12-07T19:17:10+08:00",
+      "data_changed": true,
+      "expired": 2,
+      "fetched": 68,
+      "matching": 21,
+      "new": 2,
       "reopened": 0,
       "status": "success"
     }
