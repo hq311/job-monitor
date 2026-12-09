@@ -1,5 +1,5 @@
 {
-  "data_changed_at": "2026-12-07T19:17:10+08:00",
+  "data_changed_at": "2026-12-09T22:35:51+08:00",
   "jobs": {
     "00f759a2f953e575f257bdf3b069dfbb": {
       "categories": [
@@ -224,7 +224,7 @@
       "expired_at": null,
       "expires_at": "2026-12-14",
       "first_seen_at": "2026-12-02T03:00:20+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: CHUBB ASIA PACIFIC PTE. LTD."
@@ -527,7 +527,7 @@
       "expired_at": null,
       "expires_at": "2027-01-06",
       "first_seen_at": "2026-12-07T19:17:10+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1222,7 +1222,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1483,7 +1483,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1535,7 +1535,7 @@
       "expired_at": null,
       "expires_at": "2026-12-16",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -1970,7 +1970,7 @@
       "expired_at": null,
       "expires_at": "2026-12-12",
       "first_seen_at": "2026-11-15T17:05:25+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2333,7 +2333,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2440,7 +2440,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-09-26T15:26:12+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -2653,7 +2653,7 @@
       "expired_at": null,
       "expires_at": "2026-12-25",
       "first_seen_at": "2026-11-25T19:03:54+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -2705,7 +2705,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2752,7 +2752,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3002,6 +3002,58 @@
       "title": "FS Consulting, Life Actuarial, Senior Associate to Manager",
       "url": "https://www.mycareersfuture.gov.sg/job/consulting/fs-consulting-life-actuarial-senior-associate-manager-kpmg-services-b3a04170236f488bb32203aef011ed99",
       "vacancies": 4
+    },
+    "b88deb5247deddb9ddbfa59447f69a45": {
+      "categories": [
+        "Insurance"
+      ],
+      "company": "ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)",
+      "company_uen": "T08FC7171K",
+      "description": "Who we are\nLooking for a career that will excite, challenge and inspire you? Thinking about insurance? Perhaps you should. Working for us is a totally different experience to what you probably expect. How do you feel about the things you truly love? Don’t you want to protect them in the best way possible? Imagine if you could help people do this all over the world. You’d give them confidence and reassurance by protecting what they love most. This is no easy task. In today’s interconnected world, tackling risk is fast, unpredictable and invigorating. You’ll have to think on your feet as you manage risks big and small, from flooding to cyber-crime. You’ll be tackling issues like these in over 170 countries. It’s a big challenge, but you’ll have a truly diverse network helping you. As part of an international team, every day would provide opportunities to learn, grow and share ideas.\nAs you make an impact across borders, you’ll feel the support of being part of a strong and stable company. A long-standing player in the insurance industry, we make every effort to address the career development needs and plans of our employees to ensure their success in the future.\nSo make a difference. Be challenged. Be inspired. Be supported, Love what you do. Work for us.\nZurich Insurance has the policy to be an equal opportunity employer. We aim to attract and retain the best qualified individuals available, without regard to criteria such as race/ethnicity, national origin, religion, gender, sexual orientation, age or disability.\nAt Zurich we believe that having a culture of inclusion is essential in delivering good results. Attracting, retaining and developing a diverse workforce where employees feel valued, respected and empowered allows people to reach their full potential. As a business this diversity helps us to better reflect and understand our 4 million customers ’needs to allow us to drive better outcomes. As a global organisation, with an increasingly agile workforce, we're happy to consider flexible working arrangements.\nOur opportunity\nRun the steerco, the councils and the playbook, and still ship in the sprint. Pe'ahi scales through a network of line-of-business pods and Group capability squads, steered by an executive steerco, an architecture council and an expert group. The Strategic Programme Lead makes that machine run: one integrated plan across pods and squads, decisions that are recorded and executed, assets that pass the right gates, a playbook every pod uses, and spend and benefits tracked with the business units. Hands-on: you also deliver in the sprint.\nYour role\nAs Strategic Programme Lead your main responsibilities will involve:\n· Drive the delivery steerco: run the calendar and the committees, and bring a short, decision-ready pack built from live delivery data.\n· Keep one integrated plan for the pods and the capability squads: milestones, dependencies, critical path and delivery confidence, reported the same way everywhere.\n· Own the pod-to-squad dependency plan with Group CI (for example the API endpoints a pod needs from a capability squad) and escalate early through the agreed path.\n· Track expenses, budget and benefits with the business units and Finance: baseline, forecast, and benefits the BUs sign off.\n· Run the architecture council and the expert group as process owner: agenda, papers, minutes, decision log, and tracking every action to done. Content and standards stay with the Lead Engineer and the council members.\n· Run the asset gate: every agent, tool and component goes through the right approval steps (engineering, security, evaluation, risk and compliance) before itreaches production, with the evidence filed.\n· Consolidate the rollout playbook from what pods learn and animate its use across pods: onboarding new pods, checklists, show-and-tells.\n· Serve as the connective tissue across pod Project Managers — tracking progress, maintaining a single reporting format, and ensuring learnings are shared across pods.\n· Deliver hands-on in the sprint (about 20% of the time): playbook chapters, process mapsfor new pods, benefits models, and automated status reporting built with ourown agents.\nYour Skills and Experience\nAs Strategic Programme Lead your skills and qualifications will ideally include:\n· Senior programme leadership in a multi-country technology transformation, with executive steering committees.\n· Experience running technical governance: a design authority, architecture board or stage-gate process, and making decisions stick.\n· Financial discipline: budget, spend and benefits tracked against plan with business stakeholders.\n· Influence without line authority across a matrix: you get teams you don't manage to deliver.\n· Hands-on with modern delivery and AI tools: you build the reporting, the model or the document yourself rather than commissioning it.",
+      "employment_types": [
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-08",
+      "first_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
+      ],
+      "minimum_years_experience": 8,
+      "position_levels": [
+        "Middle Management"
+      ],
+      "posted_at": "2026-12-09",
+      "reopened_at": null,
+      "salary_max": 17000,
+      "salary_min": 12000,
+      "salary_period": "Monthly",
+      "skills": [
+        "Diversity Awareness and Management",
+        "Agile management",
+        "Influencing",
+        "Global Management",
+        "Delivering Results",
+        "Assisting Others",
+        "council meetings",
+        "Career Exploration",
+        "Steering and Helmsmanship",
+        "International Experience",
+        "Sprint (scrum)",
+        "Customer Satisfaction",
+        "Flexible Working",
+        "lead programmes",
+        "Challenge Driven",
+        "Insurance"
+      ],
+      "source_job_id": "b88deb5247deddb9ddbfa59447f69a45",
+      "source_job_post_id": "MCF-2026-2194743",
+      "status": "active",
+      "title": "Strategic Programme Lead",
+      "url": "https://www.mycareersfuture.gov.sg/job/insurance/strategic-programme-lead-zurich-insurance-company-b88deb5247deddb9ddbfa59447f69a45",
+      "vacancies": 1
     },
     "bbe939cb2765b116eb4ce7fa871f29da": {
       "categories": [
@@ -3324,7 +3376,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -3425,7 +3477,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3534,7 +3586,7 @@
       "expired_at": null,
       "expires_at": "2026-12-18",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3734,7 +3786,7 @@
       "expired_at": null,
       "expires_at": "2027-01-06",
       "first_seen_at": "2026-12-07T19:17:10+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3787,7 +3839,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4024,6 +4076,56 @@
       "title": "Assistant Actuarial Manager",
       "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/assistant-actuarial-manager-tokio-marine-life-insurance-singapore-e4689fa148ddd57c7293a76e3919f733",
       "vacancies": 2
+    },
+    "e5e2b3b17b5de881a19ab5f8e1c8335e": {
+      "categories": [
+        "Insurance"
+      ],
+      "company": "SUN LIFE ASSURANCE COMPANY OF CANADA SINGAPORE BRANCH",
+      "company_uen": "T19FC0132B",
+      "description": "At Sun Life, we cultivate a High-Performance, Caring Culture that empowers our people to achieve outstanding results, embrace continuous growth, and create meaningful impact. We succeed together by fostering an inclusive environment where wellbeing, collaboration, and accountability are equally valued.\nJob Purpose\nThe Senior Analyst is responsible for delivering accurate and timely actuarial production and analysis to support regulatory financial reporting. The role focuses on the production and analysis of actuarial reserves, capital, and other statutory actuarial requirements in accordance with Singapore regulatory standards. It also encompasses actuarial modelling, risk assessment, and the identification and mitigation of key actuarial risks.\nMajor Accountabilities\nProduce and analyse actuarial reserves, capital calculations, and other statutory actuarial metrics for submission to regulatory bodies, including the Monetary Authority of Singapore (MAS), the Life Insurance Association (LIA), and the Singapore Deposit Insurance Corporation (SDIC).\nPerform actuarial modelling to support Singapore reserve and capital requirements, ensuring alignment with Sun Life Group standards and local regulatory expectations.\nAnalyse movements in reserves and solvency to assess the financial impact of business developments and market conditions.\nDrive continuous improvement of actuarial reporting processes to enhance efficiency, strengthen controls, and support a robust governance environment.\nRole Requirements\nEducation and Experience\nMinimum of 3 years’ experience in actuarial valuation or related actuarial roles.\nProfessional Qualification\nDemonstrated good progress in actuarial examinations.\nSkills and Knowledge\nProficiency in actuarial software.\nKnowledge of Singapore RBC 2 requirements is preferred.\nExperience in actuarial process improvement and automation is an advantage.",
+      "employment_types": [
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-08",
+      "first_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 3,
+      "position_levels": [
+        "Junior Executive"
+      ],
+      "posted_at": "2026-12-09",
+      "reopened_at": null,
+      "salary_max": 9000,
+      "salary_min": 7200,
+      "salary_period": "Monthly",
+      "skills": [
+        "capital requirements",
+        "MASM",
+        "Business and Market Development",
+        "Microsoft Excel",
+        "Valuation",
+        "regulatory standards",
+        "Business Analysis",
+        "Governance solutions",
+        "improve control systems",
+        "Actuarial Science",
+        "Life Insurance",
+        "Presentation Skills",
+        "Capital",
+        "Financial Reporting"
+      ],
+      "source_job_id": "e5e2b3b17b5de881a19ab5f8e1c8335e",
+      "source_job_post_id": "MCF-2026-2192255",
+      "status": "active",
+      "title": "Senior Analyst, Actuarial",
+      "url": "https://www.mycareersfuture.gov.sg/job/insurance/senior-analyst-actuarial-sun-life-assurance-company-canada-singapore-branch-e5e2b3b17b5de881a19ab5f8e1c8335e",
+      "vacancies": 1
     },
     "e6f8758a9ebf7466bb0d38c6b908d71b": {
       "categories": [
@@ -4402,7 +4504,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4454,7 +4556,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4507,7 +4609,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4664,7 +4766,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -4820,7 +4922,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-07T19:17:10+08:00",
+      "last_seen_at": "2026-12-09T22:35:51+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -5435,6 +5537,17 @@
       "expired": 2,
       "fetched": 68,
       "matching": 21,
+      "new": 2,
+      "reopened": 0,
+      "status": "success"
+    },
+    {
+      "active": 23,
+      "checked_at": "2026-12-09T22:35:51+08:00",
+      "data_changed": true,
+      "expired": 0,
+      "fetched": 69,
+      "matching": 23,
       "new": 2,
       "reopened": 0,
       "status": "success"
