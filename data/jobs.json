@@ -1,5 +1,5 @@
 {
-  "data_changed_at": "2026-12-09T22:35:51+08:00",
+  "data_changed_at": "2026-12-12T01:55:43+08:00",
   "jobs": {
     "00f759a2f953e575f257bdf3b069dfbb": {
       "categories": [
@@ -224,7 +224,7 @@
       "expired_at": null,
       "expires_at": "2026-12-14",
       "first_seen_at": "2026-12-02T03:00:20+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: CHUBB ASIA PACIFIC PTE. LTD."
@@ -527,7 +527,7 @@
       "expired_at": null,
       "expires_at": "2027-01-06",
       "first_seen_at": "2026-12-07T19:17:10+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1222,7 +1222,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1483,7 +1483,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1522,6 +1522,62 @@
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/associate-ai-engineer-zurich-insurance-company-5c1971ffcf5d27fd33532fbfdcbd2dae",
       "vacancies": 1
     },
+    "5c7c3f35e99a8fdb11c4f22edb7ccbc3": {
+      "categories": [
+        "Banking and Finance",
+        "Consulting",
+        "Insurance",
+        "Professional Services"
+      ],
+      "company": "ERNST & YOUNG ADVISORY PTE. LTD.",
+      "company_uen": "198905395E",
+      "description": "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all.\nThe Opportunity\nAs part of our life actuarial team, you’ll focus on high-impact opportunities to apply your knowledge and experience that will shape our services. You’ll build valuable relationships with clients and develop strong capabilities, through both formal training and working with senior mentors and talented colleagues. You will be at the forefront of issues that are shaping the insurance industry in Asia and gain a wide exposure to a diverse range of actuarial projects.\nYour Key Responsibilities\nAs a Manager in the Actuarial team, you will be assisting and leading the delivery of a wide range of client engagements, leading or working as part of a project team, relating to IFRS 17, Appointed Actuary work, actuarial valuation, pricing and product development, actuarial modelling, Merger & Acquisitions (M&A) and due diligence. You will also be performing evaluation in areas related to financial risk, product distribution and capital issues. You will also work with advanced financial modeling approaches and systems, e.g. designing valuation and Asset Liability Management (ALM) frameworks.\nSkills and Attributes for Success\nGood understanding of economic or market issues and the ability to interpret their impact on clients\nPossess strong interpersonal and teaming skills\nHas strong analytical and creative skills\nLeverage technology to continually learn, improve service delivery and maintain our leading edge best practices\nTo Qualify for the role, you must have\nMinimum 7 years of experience in the life actuarial team or an actuarial consulting firm.\nNewly or Nearly qualified with either the Institute and Faculty of Actuaries (UK), the Society of Actuaries (US) or the Institute of Actuaries of Australia\nGood knowledge of Prophet software\nGood written and verbal communication skills\nIdeally, you’ll also have\nDepth of experience in at least one of the following areas:\n- financial modeling\n- financial and regulatory reporting\n- product and distribution strategy\n- ERM / Solvency II\n- M&A due diligence\nWhat we look for\nHighly motivated individuals with excellent problem-solving skills and the ability to prioritize shifting workloads in a rapidly changing industry. An effective communicator, you’ll be a confident team player that collaborates with people from various teams while looking to develop your career in a dynamic organization.\nWhat we offer\nContinuous learning: You’ll develop the mindset and skills to navigate whatever comes next.\nSuccess as defined by you: We’ll provide the tools and flexibility, so you can make a meaningful impact, your way.\nTransformative leadership: We’ll give you the insights, coaching and confidence to be the leader the world needs.\nDiverse and inclusive culture: You’ll be embraced for who you are and empowered to use your voice to help others find theirs.\nIf you can demonstrate that you meet the criteria above, please contact us as soon as possible.",
+      "employment_types": [
+        "Permanent",
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-11",
+      "first_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 7,
+      "position_levels": [
+        "Manager"
+      ],
+      "posted_at": "2026-12-12",
+      "reopened_at": null,
+      "salary_max": 16760,
+      "salary_min": 11060,
+      "salary_period": "Monthly",
+      "skills": [
+        "Upselling",
+        "Distribution Strategies",
+        "Reinsurance",
+        "M&A due diligence",
+        "Interpersonal Skills",
+        "Technology-Enabled Learning Delivery",
+        "Needs Analysis",
+        "Client Perspectives",
+        "Travel Agency",
+        "Life Insurance",
+        "Financial Modelling",
+        "Service Delivery Management",
+        "Conflict Management",
+        "Creativity",
+        "Regulatory Reporting",
+        "Solvency II"
+      ],
+      "source_job_id": "5c7c3f35e99a8fdb11c4f22edb7ccbc3",
+      "source_job_post_id": "MCF-2026-2209693",
+      "status": "active",
+      "title": "Actuarial Life Insurance (Financial Services) Manager, Risk Consulting",
+      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/actuarial-life-insurance-manager-risk-consulting-ernst-young-advisory-5c7c3f35e99a8fdb11c4f22edb7ccbc3",
+      "vacancies": 5
+    },
     "623eaa3de59792b4307fbead0cf2b296": {
       "categories": [
         "Insurance"
@@ -1535,7 +1591,7 @@
       "expired_at": null,
       "expires_at": "2026-12-16",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -1967,10 +2023,10 @@
       "employment_types": [
         "Full Time"
       ],
-      "expired_at": null,
+      "expired_at": "2026-12-12T01:55:43+08:00",
       "expires_at": "2026-12-12",
       "first_seen_at": "2026-11-15T17:05:25+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -1998,10 +2054,62 @@
       ],
       "source_job_id": "7d01b8e53d9311e729db0e2f628ba135",
       "source_job_post_id": "MCF-2026-2008782",
-      "status": "active",
+      "status": "expired",
       "title": "Actuarial Analyst (General Insurance)",
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/actuarial-analyst-united-overseas-insurance-7d01b8e53d9311e729db0e2f628ba135",
       "vacancies": 1
+    },
+    "841cf5547d00117ae4acfb61122c2604": {
+      "categories": [
+        "Accounting / Auditing / Taxation"
+      ],
+      "company": "ADECCO PERSONNEL PTE LTD",
+      "company_uen": "198500164K",
+      "description": "Job Summary\nThe jobholder supports experience monitoring, assumption setting, impact and sensitivity testing, and Universal Life Fund Management within the Actuarial Services Department to meet business needs.\nResponsibilities\nSupport experience monitoring and assumption setting to ensure accurate actuarial analysis for business decision-making\nPerform impact and sensitivity testing to evaluate risks and inform Universal Life Fund Management strategies\nDeliver monthly and quarterly management information reports to internal stakeholders to support operational oversight\nAssist in ad-hoc actuarial projects and onboarding of new insurance products to facilitate business growth\nCollaborate with the group office and external actuarial consultants to ensure compliance with HSBC guidelines and statutory regulations\nCommunicate effectively in both written and spoken forms to coordinate with internal teams and external partners\nWork independently and collaboratively across departments to achieve team objectives\nApply technical, analytical, and problem-solving skills to address actuarial challenges and improve processes\nPreferred competencies and qualifications\nHands-on experience with Prophet actuarial software and/or SQL/Python programming to enhance data analysis and modeling capabilities\n0 to 2 years of actuarial experience demonstrating foundational knowledge and practical application in actuarial tasks\nPositive attitude and strong interpersonal skills to contribute constructively within a team environment\nNext Steps\nDrop your resume and contact us to follow-up, or send your resume to jayden.tan@adecco.com\nOnly shortlisted candidates will be contacted",
+      "employment_types": [
+        "Contract"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-10",
+      "first_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 4,
+      "position_levels": [
+        "Senior Executive"
+      ],
+      "posted_at": "2026-12-11",
+      "reopened_at": null,
+      "salary_max": 7000,
+      "salary_min": 4000,
+      "salary_period": "Monthly",
+      "skills": [
+        "Analytical Approach",
+        "IFRS",
+        "Business Analysis Planning",
+        "Risk Assessment",
+        "Regulatory Compliance",
+        "Valuation",
+        "Reinsurance",
+        "Life Assurance",
+        "Actuarial Science",
+        "Actuarial Consulting",
+        "Analytical and Problem-Solving Skills",
+        "Life Insurance",
+        "Management Reporting",
+        "Actuarial Services",
+        "Collaborate With Internal Team",
+        "Technical Hiring"
+      ],
+      "source_job_id": "841cf5547d00117ae4acfb61122c2604",
+      "source_job_post_id": "MCF-2026-2206729",
+      "status": "active",
+      "title": "Actuarial Services (up to 7k)",
+      "url": "https://www.mycareersfuture.gov.sg/job/accounting/actuarial-services-adecco-personnel-841cf5547d00117ae4acfb61122c2604",
+      "vacancies": 2
     },
     "84cbcfceb1fad622befa772213d1c8ad": {
       "categories": [
@@ -2164,6 +2272,58 @@
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/head-commercial-operations-apac-chubb-asia-pacific-85175ab2bf45430eae780e55d33ac507",
       "vacancies": 1
     },
+    "884adb4b513f5bfe9d81c4bdb25138ba": {
+      "categories": [
+        "Insurance"
+      ],
+      "company": "MICHAEL PAGE (PERSONNEL) PTE. LTD.",
+      "company_uen": "201736642C",
+      "description": "Support a major insurance integration and IFRS 17 transformation project.\nGain exposure to actuarial reporting, data migration and automation.\nAbout Our Client\nOur client is a well-established insurance provider with a strong presence in the Asia-Pacific region. As part of an ongoing business transformation and integration journey, the organisation is investing heavily in actuarial reporting enhancements, data governance, and automation capabilities.\nJob Description\nSupport actuarial reporting activities across General Insurance and Health portfolios.\nAssist in reviewing and analysing IFRS 17 reporting methodologies and frameworks.\nPerform data analysis, reconciliations and impact assessments to support reporting and integration initiatives.\nSupport actuarial model enhancements, testing activities and process improvement projects.\nParticipate in data migration exercises, including validation, mapping and reconciliation activities.\nAssist with monthly and quarterly reporting deliverables, ensuring accuracy and timely completion.\nThe Successful Applicant\nDegree in Actuarial Science, Mathematics, Statistics, Data Analytics or a related discipline.\nAtleast 1 year of relevant experience\nProficiency in Python for data analysis, automation and reporting support.\nWhat's on Offer\nThis role offers a unique opportunity to be involved in a high-profile transformation programme within the insurance industry while building valuable experience in IFRS 17 reporting, actuarial modelling, data migration and automation. You will work closely with experienced actuarial professionals, gain exposure to large-scale business integration projects.\nContact\nGinny Teo (Lic No: R22104515/ EA no: 18C9065)\nQuote job ref\nJN-122026-7161990\nPhone number\n+65 6541 9926\nMichael Page (Personnel) Pte Ltd | Registration No.201736642C",
+      "employment_types": [
+        "Contract"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-10",
+      "first_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "location": "Islandwide",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 1,
+      "position_levels": [
+        "Professional"
+      ],
+      "posted_at": "2026-12-11",
+      "reopened_at": null,
+      "salary_max": 7500,
+      "salary_min": 5500,
+      "salary_period": "Monthly",
+      "skills": [
+        "Quarterly reports",
+        "Validation",
+        "Reconciliation Processes",
+        "Data Analysis",
+        "Valuation",
+        "Reinsurance",
+        "Ensuring Data Accuracy",
+        "Mathematics",
+        "Actuarial Support",
+        "Actuarial Science",
+        "Data Migration",
+        "Reporting",
+        "Impact Indicators, Measurement and Reporting",
+        "Test Development",
+        "Health Insurance",
+        "Internal and External Reporting"
+      ],
+      "source_job_id": "884adb4b513f5bfe9d81c4bdb25138ba",
+      "source_job_post_id": "MCF-2026-2204680",
+      "status": "active",
+      "title": "Actuarial Analyst (Contract) - General Insurance & Health",
+      "url": "https://www.mycareersfuture.gov.sg/job/insurance/actuarial-analyst-general-insurance-health-michael-page-884adb4b513f5bfe9d81c4bdb25138ba",
+      "vacancies": 1
+    },
     "8bb2a46d44cb7d5ffd79b2c8fae410fa": {
       "categories": [
         "Consulting"
@@ -2316,6 +2476,59 @@
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/associate-ai-engineer-zurich-insurance-company-8c7d83be244ffb133cd5c27b32ccd18b",
       "vacancies": 1
     },
+    "8e90159ed34f57559e6e04b05d9d5fc4": {
+      "categories": [
+        "Banking and Finance",
+        "Insurance"
+      ],
+      "company": "MORGAN MCKINLEY PTE. LTD.",
+      "company_uen": "200503018E",
+      "description": "We are seeking an analytical and detail-oriented Actuarial Analyst. You will support experience monitoring, assumption setting, and sensitivity testing while managing Universal Life fund performance and preparing management information (MI) reports. Collaborating closely with group teams and external consultants, you will contribute to new product onboarding, ad-hoc actuarial projects, and regulatory compliance to drive sound business decisions.\nKey Responsibilities:\nConduct experience monitoring, set actuarial assumptions, run sensitivity and impact analyses, and assist with Universal Life fund management to align with commercial objectives.\nPrepare and deliver monthly and quarterly management information (MI) reports for internal teams.\nContribute to special actuarial initiatives and assist with the technical setup and launch of new insurance products.\nPartner with group-level teams and external actuarial advisors to ensure all work complies with internal corporate standards and statutory regulatory requirements.\nRequirements:\nDiploma or Bachelor’s degree in a quantitative field\nEntry-level to 2 years of experience in an actuarial function.\nStrong quantitative, analytical, and problem-solving abilities. Familiarity with actuarial modeling software (such as Prophet) or programming/query languages (SQL, Python) is advantageous.\nClear verbal and written communication skills, with a collaborative mindset and positive attitude for working independently and across cross-functional departments.\nInterested candidates may apply through the application system or send it to sg-rscontracting@morganmckinley.com. Shortlisted candidates will be notified.\nBy sending us your personal data and curriculum vitae (CV), you are deemed to consent to Morgan Mckinley Pte Ltd and its affiliates to collect, use and disclose your personal data for the purposes set out in the Privacy Policy available at https://www.morganmckinley.com/sg/privacy-policy. You acknowledge that you have read, understood, and agree with the Privacy Policy.\nMorgan McKinley Pte Ltd\nKoh Boon Sien\nEA Licence No: 11C5502\nEA Registration No. R1110345",
+      "employment_types": [
+        "Contract"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-10",
+      "first_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "location": "Islandwide",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 1,
+      "position_levels": [
+        "Junior Executive"
+      ],
+      "posted_at": "2026-12-11",
+      "reopened_at": null,
+      "salary_max": 6000,
+      "salary_min": 4500,
+      "salary_period": "Monthly",
+      "skills": [
+        "Analytical Approach",
+        "Modeling Tool",
+        "Prophet",
+        "month end reports",
+        "Query Language",
+        "Quantitative Analysis",
+        "Insurance Products",
+        "Business Standards",
+        "Universal Life",
+        "SQL",
+        "Actuarial Consulting",
+        "Analytical and Problem-Solving Skills",
+        "Python",
+        "Good Written Communication Skills",
+        "Internal Reporting",
+        "Able To Work Independently"
+      ],
+      "source_job_id": "8e90159ed34f57559e6e04b05d9d5fc4",
+      "source_job_post_id": "MCF-2026-2206216",
+      "status": "active",
+      "title": "Actuarial Analyst - 12 Months Contract - up to SGD6k",
+      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/actuarial-analyst-12-months-contract-sgd6k-morgan-mckinley-8e90159ed34f57559e6e04b05d9d5fc4",
+      "vacancies": 1
+    },
     "91af434ff2f7f95412d8486bc8c3245b": {
       "categories": [
         "Banking and Finance",
@@ -2333,7 +2546,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2440,7 +2653,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-09-26T15:26:12+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -2653,7 +2866,7 @@
       "expired_at": null,
       "expires_at": "2026-12-25",
       "first_seen_at": "2026-11-25T19:03:54+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -2705,7 +2918,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2752,7 +2965,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3003,6 +3216,62 @@
       "url": "https://www.mycareersfuture.gov.sg/job/consulting/fs-consulting-life-actuarial-senior-associate-manager-kpmg-services-b3a04170236f488bb32203aef011ed99",
       "vacancies": 4
     },
+    "b42f31f23d44ae91cf447c1bd51c6b9c": {
+      "categories": [
+        "Banking and Finance",
+        "Consulting",
+        "Insurance",
+        "Professional Services"
+      ],
+      "company": "ERNST & YOUNG ADVISORY PTE. LTD.",
+      "company_uen": "198905395E",
+      "description": "We are the only professional services organisation who has a separate business dedicated exclusively to the financial services marketplace. Join Financial Services (FSO) and you will work with multi-disciplinary teams from around the world to deliver a global perspective. Aligned to key industry groups including asset management, banking and capital markets, insurance and private equity, we provide integrated advisory, assurance, tax, and transaction services.\nOur Insurance and Actuarial Advisory Services practice comprises two areas: Life/Health Insurance and Property/Casualty products and services. Join this team and you will provide clients with traditional actuarial services (e.g., reserving, pricing and mergers and acquisition support), as well as leading edge services such as financial reporting and measurement, financial risk management, modelling, hedging, reinsurance, securitization, economic capital and solvency.\nWith so many offerings, you have the opportunity to develop your career through a broad scope of engagements, mentoring and formal learning. That's how we develp outstanding leaders who team to deliver on our promises to all of our stakeholders, and in so doing, play a critical role in byulding a better working world for our people, for our clients and for our communities. Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.\nThe Opportunity\nAs part of our non-life actuarial team, you’ll focus on high-impact opportunities to apply your knowledge and experience that will shape our services. You’ll build valuable relationships with clients and develop strong capabilities, through both formal training and working with senior mentors and talented colleagues. You will be at the forefront of issues that are shaping the insurance industry in Asia and gain a wide exposure to a diverse range of actuarial projects.\nYour Key Responsibilities\nYou will be assisting and leading the delivery of a wide range of client engagements, leading or working as part of a project team, relating to, Merger & Acquisitions (M&A) and due diligence; valuation, pricing and product development and regulatory changes. You will also be performing evaluation in areas related to financial risk, product distribution and capital issues.\nSkills and Attributes for Success\nGood understanding of economic or market issues and the ability to interpret their impact on clients\nPossess strong interpersonal and teaming skills\nHas strong analytical and creative skills\nLeverage technology to continually learn, improve service delivery and maintain our leading edge best practices\nTo Qualify for the Role you must have\nMinimum 3 years of experience in the non-life actuarial team or an actuarial consulting firm. Candidates with more experiences will be considered for a more senior level\nNewly or Nearly qualified with either the Institute and Faculty of Actuaries (UK), the Society of Actuaries (US) or the Institute of Actuaries of Australia\nGood written and verbal communication skills\nIdeally, you’ll also have\nDepth of experience in at least one of the following areas:\nfinancial modeling\nfinancial and regulatory reporting\nreserving\nproduct pricing and distribution strategy\nERM / Solvency II\nM&A due diligence\nWhat we look for\nHighly motivated individuals with excellent problem-solving skills and the ability to prioritize shifting workloads in a rapidly changing industry. An effective communicator, you’ll be a confident leader equipped with strong people management skills and a genuine passion to make things happen in a dynamic organization.\nWhat we offer\nContinuous learning: You’ll develop the mindset and skills to navigate whatever comes next.\nSuccess as defined by you: We’ll provide the tools and flexibility, so you can make a meaningful impact, your way.\nTransformative leadership: We’ll give you the insights, coaching and confidence to be the leader the world needs.\nDiverse and inclusive culture: You’ll be embraced for who you are and empowered to use your voice to help others find theirs\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible.\nApply now.\nEY | Shape the future with confidence\nEY exists to build a better working world, helping to create long-term value for clients, people and society and build trust in the capital markets.\nEnabled by data and technology, diverse EY teams in over 150 countries provide trust through assurance and help clients grow, transform and operate.\nWorking across assurance, consulting, law, strategy, tax and transactions, EY teams ask better questions to find new answers for the complex issues facing our world today.",
+      "employment_types": [
+        "Permanent",
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-11",
+      "first_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 3,
+      "position_levels": [
+        "Senior Executive"
+      ],
+      "posted_at": "2026-12-12",
+      "reopened_at": null,
+      "salary_max": 11100,
+      "salary_min": 5800,
+      "salary_period": "Monthly",
+      "skills": [
+        "IFRS",
+        "Upselling",
+        "Valuation",
+        "M&A due diligence",
+        "Interpersonal Skills",
+        "Pricing Strategy",
+        "Technology-Enabled Learning Delivery",
+        "Client Perspectives",
+        "Life Insurance",
+        "Financial Modelling",
+        "Service Delivery Management",
+        "test area",
+        "Creativity",
+        "Acquisitions",
+        "Regulatory Reporting",
+        "Solvency II"
+      ],
+      "source_job_id": "b42f31f23d44ae91cf447c1bd51c6b9c",
+      "source_job_post_id": "MCF-2026-2209682",
+      "status": "active",
+      "title": "Actuarial - Non-Life Insurance (Financial Services) Senior Consultant, Risk Consulting",
+      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/actuarial-non-life-insurance-senior-consultant-risk-consulting-ernst-young-advisory-b42f31f23d44ae91cf447c1bd51c6b9c",
+      "vacancies": 5
+    },
     "b88deb5247deddb9ddbfa59447f69a45": {
       "categories": [
         "Insurance"
@@ -3016,7 +3285,7 @@
       "expired_at": null,
       "expires_at": "2027-01-08",
       "first_seen_at": "2026-12-09T22:35:51+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3376,7 +3645,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -3477,7 +3746,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3586,7 +3855,7 @@
       "expired_at": null,
       "expires_at": "2026-12-18",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3786,7 +4055,7 @@
       "expired_at": null,
       "expires_at": "2027-01-06",
       "first_seen_at": "2026-12-07T19:17:10+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3839,7 +4108,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4090,7 +4359,7 @@
       "expired_at": null,
       "expires_at": "2027-01-08",
       "first_seen_at": "2026-12-09T22:35:51+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4504,7 +4773,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4556,7 +4825,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4609,7 +4878,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4647,6 +4916,118 @@
       "title": "Full Stack Engineer",
       "url": "https://www.mycareersfuture.gov.sg/job/information-technology/full-stack-engineer-zurich-insurance-company-f1989146cf02113e0a76a1b00b91cdaf",
       "vacancies": 1
+    },
+    "f28b523c5b07d8bab92e0a4746c0f264": {
+      "categories": [
+        "Banking and Finance",
+        "Consulting",
+        "Insurance",
+        "Professional Services"
+      ],
+      "company": "ERNST & YOUNG ADVISORY PTE. LTD.",
+      "company_uen": "198905395E",
+      "description": "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all.\nThe Opportunity\nAs part of our life actuarial team, you’ll focus on high-impact opportunities to apply your knowledge and experience that will shape our services. You’ll build valuable relationships with clients and develop strong capabilities, through both formal training and working with senior mentors and talented colleagues. You will be at the forefront of issues that are shaping the insurance industry in Asia and gain a wide exposure to a diverse range of actuarial projects.\nYour Key Responsibilities\nAs a Senior Consultant in the Actuarial team, you will be assisting and leading the delivery of a wide range of client engagements, leading or working as part of a project team, relating to IFRS 17, Appointed Actuary work, actuarial valuation, pricing and product development, actuarial modelling, Merger & Acquisitions (M&A) and due diligence. You will also be performing evaluation in areas related to financial risk, product distribution and capital issues. You will also work with advanced financial modeling approaches and systems, e.g. designing valuation and Asset Liability Management (ALM) frameworks.\nSkills and Attributes for Success\nGood understanding of economic or market issues and the ability to interpret their impact on clients\nPossess strong interpersonal and teaming skills\nHas strong analytical and creative skills\nLeverage technology to continually learn, improve service delivery and maintain our leading-edge best practices\nTo Qualify for the role, you must have\nMin 3 years of experience in the life actuarial team or an actuarial consulting firm\nNewly or Nearly qualified with either the Institute and Faculty of Actuaries (UK), the Society of Actuaries (US) or the Institute of Actuaries of Australia\nGood knowledge of Prophet software\nGood written and verbal communication skills\nIdeally, you’ll also have\nDepth of experience in at least one of the following areas:\nFinancial modeling\nFinancial and regulatory reporting\nProduct and distribution strategy\nERM / Solvency II\nM&A due diligence\nWhat we look for\nHighly motivated individuals with excellent problem-solving skills and the ability to prioritize shifting workloads in a rapidly changing industry. An effective communicator, you’ll be a confident team player that collaborates with people from various teams while looking to develop your career in a dynamic organization.\nWhat working at EY offers\nWe offer a competitive compensation package where you’ll be rewarded based on your performance and recognized for the value you bring to our business. We also offer you:\nSupport, coaching and feedback from some of the most engaging colleagues around\nOpportunities to develop new skills and progress your career\nThe freedom and flexibility to handle your role in a way that’s right for you\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible.",
+      "employment_types": [
+        "Permanent",
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-11",
+      "first_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 3,
+      "position_levels": [
+        "Senior Executive"
+      ],
+      "posted_at": "2026-12-12",
+      "reopened_at": null,
+      "salary_max": 11060,
+      "salary_min": 5850,
+      "salary_period": "Monthly",
+      "skills": [
+        "Distribution Strategies",
+        "Valuation",
+        "Administrative Work",
+        "Reinsurance",
+        "M&A due diligence",
+        "Interpersonal Skills",
+        "Technology-Enabled Learning Delivery",
+        "Client Perspectives",
+        "Actuarial Science",
+        "General Insurance",
+        "Life Insurance",
+        "Financial Modelling",
+        "Service Delivery Management",
+        "Creativity",
+        "Regulatory Reporting",
+        "Solvency II"
+      ],
+      "source_job_id": "f28b523c5b07d8bab92e0a4746c0f264",
+      "source_job_post_id": "MCF-2026-2209689",
+      "status": "active",
+      "title": "Actuarial Life Insurance (Financial Services) Senior Consultant, Risk Consulting",
+      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/actuarial-life-insurance-senior-consultant-risk-consulting-ernst-young-advisory-f28b523c5b07d8bab92e0a4746c0f264",
+      "vacancies": 5
+    },
+    "f3ce2f2ee83870d9fd8088e868365e32": {
+      "categories": [
+        "Banking and Finance",
+        "Consulting",
+        "Insurance",
+        "Professional Services"
+      ],
+      "company": "ERNST & YOUNG ADVISORY PTE. LTD.",
+      "company_uen": "198905395E",
+      "description": "We are the only professional services organisation who has a separate business dedicated exclusively to the financial services marketplace. Join Financial Services (FSO) and you will work with multi-disciplinary teams from around the world to deliver a global perspective. Aligned to key industry groups including asset management, banking and capital markets, insurance and private equity, we provide integrated advisory, assurance, tax, and transaction services.\nOur Insurance and Actuarial Advisory Services practice comprises two areas: Life/Health Insurance and Property/Casualty products and services. Join this team and you will provide clients with traditional actuarial services (e.g., reserving, pricing and mergers and acquisition support), as well as leading edge services such as financial reporting and measurement, financial risk management, modelling, hedging, reinsurance, securitization, economic capital and solvency.\nWith so many offerings, you have the opportunity to develop your career through a broad scope of engagements, mentoring and formal learning. That's how we develp outstanding leaders who team to deliver on our promises to all of our stakeholders, and in so doing, play a critical role in byulding a better working world for our people, for our clients and for our communities. Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.\nThe Opportunity\nAs part of our non-life actuarial team, you’ll focus on high-impact opportunities to apply your knowledge and experience that will shape our services. You’ll build valuable relationships with clients and develop strong capabilities, through both formal training and working with senior mentors and talented colleagues. You will be at the forefront of issues that are shaping the insurance industry in Asia and gain a wide exposure to a diverse range of actuarial projects.\nYour Key Responsibilities\nYou will be assisting and leading the delivery of a wide range of client engagements, leading or working as part of a project team, relating to, Merger & Acquisitions (M&A) and due diligence; valuation, pricing and product development and regulatory changes. You will also be performing evaluation in areas related to financial risk, product distribution and capital issues.\nSkills and Attributes for Success\nGood understanding of economic or market issues and the ability to interpret their impact on clients\nPossess strong interpersonal and teaming skills\nHas strong analytical and creative skills\nLeverage technology to continually learn, improve service delivery and maintain our leading edge best practices\nTo Qualify for the Role you must have\nMinimum 7 years of experience in the non-life actuarial team or an actuarial consulting firm. Candidates with more experiences will be considered for a more senior level\nNewly or Nearly qualified with either the Institute and Faculty of Actuaries (UK), the Society of Actuaries (US) or the Institute of Actuaries of Australia\nGood written and verbal communication skills\nIdeally, you’ll also have\nDepth of experience in at least one of the following areas:\nfinancial modeling\nfinancial and regulatory reporting\nreserving\nproduct pricing and distribution strategy\nERM / Solvency II\nM&A due diligence\nWhat we look for\nHighly motivated individuals with excellent problem-solving skills and the ability to prioritize shifting workloads in a rapidly changing industry. An effective communicator, you’ll be a confident leader equipped with strong people management skills and a genuine passion to make things happen in a dynamic organization.\nWhat we offer\nContinuous learning: You’ll develop the mindset and skills to navigate whatever comes next.\nSuccess as defined by you: We’ll provide the tools and flexibility, so you can make a meaningful impact, your way.\nTransformative leadership: We’ll give you the insights, coaching and confidence to be the leader the world needs.\nDiverse and inclusive culture: You’ll be embraced for who you are and empowered to use your voice to help others find theirs\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible.\nThe exceptional EY experience. It’s yours to build\nApply now.",
+      "employment_types": [
+        "Permanent",
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-11",
+      "first_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 7,
+      "position_levels": [
+        "Manager"
+      ],
+      "posted_at": "2026-12-12",
+      "reopened_at": null,
+      "salary_max": 16760,
+      "salary_min": 11100,
+      "salary_period": "Monthly",
+      "skills": [
+        "IFRS",
+        "Valuation",
+        "Reinsurance",
+        "M&A due diligence",
+        "Interpersonal Skills",
+        "Pricing Strategy",
+        "Technology-Enabled Learning Delivery",
+        "Client Perspectives",
+        "Life Insurance",
+        "Financial Modelling",
+        "Service Delivery Management",
+        "test area",
+        "Creativity",
+        "Acquisitions",
+        "Regulatory Reporting",
+        "Solvency II"
+      ],
+      "source_job_id": "f3ce2f2ee83870d9fd8088e868365e32",
+      "source_job_post_id": "MCF-2026-2209684",
+      "status": "active",
+      "title": "Actuarial - Non-Life Insurance (Financial Services) Manager, Risk Consulting",
+      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/actuarial-non-life-insurance-manager-risk-consulting-ernst-young-advisory-f3ce2f2ee83870d9fd8088e868365e32",
+      "vacancies": 5
     },
     "f3eb15a841b66ece6701d53f9e38f57a": {
       "categories": [
@@ -4766,7 +5147,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -4922,7 +5303,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-09T22:35:51+08:00",
+      "last_seen_at": "2026-12-12T01:55:43+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -5549,6 +5930,17 @@
       "fetched": 69,
       "matching": 23,
       "new": 2,
+      "reopened": 0,
+      "status": "success"
+    },
+    {
+      "active": 29,
+      "checked_at": "2026-12-12T01:55:43+08:00",
+      "data_changed": true,
+      "expired": 1,
+      "fetched": 71,
+      "matching": 30,
+      "new": 7,
       "reopened": 0,
       "status": "success"
     }
