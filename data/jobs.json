@@ -1,5 +1,5 @@
 {
-  "data_changed_at": "2026-12-12T01:55:43+08:00",
+  "data_changed_at": "2026-12-13T23:49:21+08:00",
   "jobs": {
     "00f759a2f953e575f257bdf3b069dfbb": {
       "categories": [
@@ -224,7 +224,7 @@
       "expired_at": null,
       "expires_at": "2026-12-14",
       "first_seen_at": "2026-12-02T03:00:20+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: CHUBB ASIA PACIFIC PTE. LTD."
@@ -527,7 +527,7 @@
       "expired_at": null,
       "expires_at": "2027-01-06",
       "first_seen_at": "2026-12-07T19:17:10+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1222,7 +1222,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1483,7 +1483,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1539,7 +1539,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -1591,7 +1591,7 @@
       "expired_at": null,
       "expires_at": "2026-12-16",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2072,7 +2072,7 @@
       "expired_at": null,
       "expires_at": "2027-01-10",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2285,7 +2285,7 @@
       "expired_at": null,
       "expires_at": "2027-01-10",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2490,7 +2490,7 @@
       "expired_at": null,
       "expires_at": "2027-01-10",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2546,7 +2546,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2653,7 +2653,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-09-26T15:26:12+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -2866,7 +2866,7 @@
       "expired_at": null,
       "expires_at": "2026-12-25",
       "first_seen_at": "2026-11-25T19:03:54+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -2918,7 +2918,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2965,7 +2965,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3233,7 +3233,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3285,7 +3285,7 @@
       "expired_at": null,
       "expires_at": "2027-01-08",
       "first_seen_at": "2026-12-09T22:35:51+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3477,6 +3477,56 @@
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/assistant-manager-actuarial-cigna-europe-insurance-company-sa-nv-singapore-branch-be9724597831aa7caeafb03acccf569d",
       "vacancies": 1
     },
+    "c1b4910846db8ce90cd34fdc7d83aab8": {
+      "categories": [
+        "Insurance",
+        "Professional Services",
+        "Others"
+      ],
+      "company": "AIA SINGAPORE PRIVATE LIMITED",
+      "company_uen": "201106386R",
+      "description": "Regular reporting and analysis (60%)\nPerform IFRS reporting tasks and take appropriate actions to address any potential issues in a timely and effective manner.\nAnalyze OPAT drivers, CSM movements, and assist in providing explanations of financial results to local management and Group Office.\nSupport the preparation of management reports, business analysis and reporting packs.\nLeverage data, automation and emerging technologies, including AI-enabled solutions, to improve reporting processes, analytics and operational efficiency.\nSystem and Model Maintenance (30%)\nMaintain actuarial models and reporting systems to support financial reporting and business requirements.\nSupport implementation and maintenance of new products, model enhancements and system changes, ensuring alignment with business and pricing requirements.\nAssist in system testing, model validation, reconciliations, user acceptance testing (UAT) and issue resolution.\nDocument system and model changes, including preparation of change logs, testing evidence and maintenance of governance documentation.\nSupport ongoing improvements to actuarial systems, processes and controls to enhance efficiency, reliability and data quality.\nStrategic planning and projects (10%)\nSupport the annual strategic planning exercise, including the enhancement of models for the budget exercise, and preparation of management reports / presentations\nSupport company projects and initiatives from a financial reporting perspective\nMinimum Job Requirements:\nEducation – University graduate (Major in Actuarial Science, Mathematics, Statistics, or related discipline)\nExperience – At least 1-2 years of life insurance-related actuarial working experience\nCertifications/Licences – Progression in, or intention to pursue, professional actuarial examinations\nTechnical Skills – Knowledge of actuarial software and programming languages such as Python, R, VBA, SQL or SAS would be an advantage",
+      "employment_types": [
+        "Permanent",
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-11",
+      "first_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 1,
+      "position_levels": [
+        "Junior Executive"
+      ],
+      "posted_at": "2026-12-12",
+      "reopened_at": null,
+      "salary_max": 5000,
+      "salary_min": 3500,
+      "salary_period": "Monthly",
+      "skills": [
+        "SAS",
+        "R Programming",
+        "Valuation",
+        "Reinsurance",
+        "Mathematics",
+        "VBA",
+        "SQL",
+        "Actuarial Science",
+        "Python",
+        "Actuarial qualifications",
+        "Statistics"
+      ],
+      "source_job_id": "c1b4910846db8ce90cd34fdc7d83aab8",
+      "source_job_post_id": "MCF-2026-2211468",
+      "status": "active",
+      "title": "Actuarial, Analyst",
+      "url": "https://www.mycareersfuture.gov.sg/job/insurance/actuarial-analyst-aia-singapore-c1b4910846db8ce90cd34fdc7d83aab8",
+      "vacancies": 1
+    },
     "c4c3a49fa2fb46b5c3fe881d851303b7": {
       "categories": [
         "Engineering",
@@ -3645,7 +3695,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -3746,7 +3796,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3855,7 +3905,7 @@
       "expired_at": null,
       "expires_at": "2026-12-18",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4055,7 +4105,7 @@
       "expired_at": null,
       "expires_at": "2027-01-06",
       "first_seen_at": "2026-12-07T19:17:10+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4108,7 +4158,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4359,7 +4409,7 @@
       "expired_at": null,
       "expires_at": "2027-01-08",
       "first_seen_at": "2026-12-09T22:35:51+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4773,7 +4823,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4825,7 +4875,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4878,7 +4928,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4934,7 +4984,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4990,7 +5040,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -5147,7 +5197,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -5303,7 +5353,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-12T01:55:43+08:00",
+      "last_seen_at": "2026-12-13T23:49:21+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -5941,6 +5991,17 @@
       "fetched": 71,
       "matching": 30,
       "new": 7,
+      "reopened": 0,
+      "status": "success"
+    },
+    {
+      "active": 30,
+      "checked_at": "2026-12-13T23:49:21+08:00",
+      "data_changed": true,
+      "expired": 0,
+      "fetched": 71,
+      "matching": 30,
+      "new": 1,
       "reopened": 0,
       "status": "success"
     }
