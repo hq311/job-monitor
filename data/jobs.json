@@ -1,5 +1,5 @@
 {
-  "data_changed_at": "2026-12-13T23:49:21+08:00",
+  "data_changed_at": "2026-12-16T05:28:32+08:00",
   "jobs": {
     "00f759a2f953e575f257bdf3b069dfbb": {
       "categories": [
@@ -221,7 +221,7 @@
       "employment_types": [
         "Permanent"
       ],
-      "expired_at": null,
+      "expired_at": "2026-12-16T05:28:32+08:00",
       "expires_at": "2026-12-14",
       "first_seen_at": "2026-12-02T03:00:20+08:00",
       "last_seen_at": "2026-12-13T23:49:21+08:00",
@@ -258,7 +258,7 @@
       ],
       "source_job_id": "07a54e75648bd7076717073b9a8180bd",
       "source_job_post_id": "MCF-2026-2136592",
-      "status": "active",
+      "status": "expired",
       "title": "Technical Product Manager - Claims Platforms",
       "url": "https://www.mycareersfuture.gov.sg/job/information-technology/technical-product-manager-claims-platforms-chubb-asia-pacific-07a54e75648bd7076717073b9a8180bd",
       "vacancies": 1
@@ -527,7 +527,7 @@
       "expired_at": null,
       "expires_at": "2027-01-06",
       "first_seen_at": "2026-12-07T19:17:10+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1222,7 +1222,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1483,7 +1483,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1539,7 +1539,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -1588,10 +1588,10 @@
       "employment_types": [
         "Full Time"
       ],
-      "expired_at": null,
+      "expired_at": "2026-12-16T05:28:32+08:00",
       "expires_at": "2026-12-16",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -1626,7 +1626,7 @@
       ],
       "source_job_id": "623eaa3de59792b4307fbead0cf2b296",
       "source_job_post_id": "MCF-2026-2032291",
-      "status": "active",
+      "status": "expired",
       "title": "Senior Manager, Financial Risk Management (Actuarial) | Life Insurance",
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/senior-manager-financial-risk-management-life-insurance-gravitas-recruitment-group-623eaa3de59792b4307fbead0cf2b296",
       "vacancies": 1
@@ -2065,14 +2065,14 @@
       ],
       "company": "ADECCO PERSONNEL PTE LTD",
       "company_uen": "198500164K",
-      "description": "Job Summary\nThe jobholder supports experience monitoring, assumption setting, impact and sensitivity testing, and Universal Life Fund Management within the Actuarial Services Department to meet business needs.\nResponsibilities\nSupport experience monitoring and assumption setting to ensure accurate actuarial analysis for business decision-making\nPerform impact and sensitivity testing to evaluate risks and inform Universal Life Fund Management strategies\nDeliver monthly and quarterly management information reports to internal stakeholders to support operational oversight\nAssist in ad-hoc actuarial projects and onboarding of new insurance products to facilitate business growth\nCollaborate with the group office and external actuarial consultants to ensure compliance with HSBC guidelines and statutory regulations\nCommunicate effectively in both written and spoken forms to coordinate with internal teams and external partners\nWork independently and collaboratively across departments to achieve team objectives\nApply technical, analytical, and problem-solving skills to address actuarial challenges and improve processes\nPreferred competencies and qualifications\nHands-on experience with Prophet actuarial software and/or SQL/Python programming to enhance data analysis and modeling capabilities\n0 to 2 years of actuarial experience demonstrating foundational knowledge and practical application in actuarial tasks\nPositive attitude and strong interpersonal skills to contribute constructively within a team environment\nNext Steps\nDrop your resume and contact us to follow-up, or send your resume to jayden.tan@adecco.com\nOnly shortlisted candidates will be contacted",
+      "description": "Job Summary\nThe jobholder supports experience monitoring, assumption setting, impact and sensitivity testing, and Universal Life Fund Management within the Actuarial Services Department to meet business needs.\nResponsibilities\nSupport experience monitoring and assumption setting to ensure accurate actuarial analysis for business decision-making\nPerform impact and sensitivity testing to evaluate risks and inform Universal Life Fund Management strategies\nDeliver monthly and quarterly management information reports to internal stakeholders to support operational oversight\nAssist in ad-hoc actuarial projects and onboarding of new insurance products to facilitate business growth\nCollaborate with the group office and external actuarial consultants to ensure compliance with HSBC guidelines and statutory regulations\nCommunicate effectively in both written and spoken forms to coordinate with internal teams and external partners\nWork independently and collaboratively across departments to achieve team objectives\nApply technical, analytical, and problem-solving skills to address actuarial challenges and improve processes\nPreferred competencies and qualifications\nHands-on experience with Prophet actuarial software and/or SQL/Python programming to enhance data analysis and modeling capabilities\n0 to 2 years of actuarial experience demonstrating foundational knowledge and practical application in actuarial tasks\nPositive attitude and strong interpersonal skills to contribute constructively within a team environment\nNext Steps\nDrop your resume and contact us to follow-up, or send your resume to jayden.tan@adecco.com\nOnly shortlisted candidates will be contacted\nJayden Tan Kok Chin\nDirect Line: +65 6697 7859\nEA Licence Number: 91C2918\nPersonnel Registration Number: R2198828",
       "employment_types": [
         "Contract"
       ],
       "expired_at": null,
       "expires_at": "2027-01-10",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2285,7 +2285,7 @@
       "expired_at": null,
       "expires_at": "2027-01-10",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2490,7 +2490,7 @@
       "expired_at": null,
       "expires_at": "2027-01-10",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2546,7 +2546,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2653,7 +2653,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-09-26T15:26:12+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -2866,7 +2866,7 @@
       "expired_at": null,
       "expires_at": "2026-12-25",
       "first_seen_at": "2026-11-25T19:03:54+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -2918,7 +2918,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2965,7 +2965,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3233,7 +3233,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3285,7 +3285,7 @@
       "expired_at": null,
       "expires_at": "2027-01-08",
       "first_seen_at": "2026-12-09T22:35:51+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3493,7 +3493,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-13T23:49:21+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3695,7 +3695,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -3796,7 +3796,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3905,7 +3905,7 @@
       "expired_at": null,
       "expires_at": "2026-12-18",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4105,7 +4105,7 @@
       "expired_at": null,
       "expires_at": "2027-01-06",
       "first_seen_at": "2026-12-07T19:17:10+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4158,7 +4158,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4409,7 +4409,7 @@
       "expired_at": null,
       "expires_at": "2027-01-08",
       "first_seen_at": "2026-12-09T22:35:51+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4823,7 +4823,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4875,7 +4875,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-11-17T18:29:04+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4928,7 +4928,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4984,7 +4984,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -5040,7 +5040,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -5197,7 +5197,7 @@
       "expired_at": null,
       "expires_at": "2026-12-17",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -5353,7 +5353,7 @@
       "expired_at": null,
       "expires_at": "2026-12-19",
       "first_seen_at": "2026-11-19T18:06:28+08:00",
-      "last_seen_at": "2026-12-13T23:49:21+08:00",
+      "last_seen_at": "2026-12-16T05:28:32+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -6002,6 +6002,17 @@
       "fetched": 71,
       "matching": 30,
       "new": 1,
+      "reopened": 0,
+      "status": "success"
+    },
+    {
+      "active": 28,
+      "checked_at": "2026-12-16T05:28:32+08:00",
+      "data_changed": true,
+      "expired": 2,
+      "fetched": 70,
+      "matching": 29,
+      "new": 0,
       "reopened": 0,
       "status": "success"
     }
