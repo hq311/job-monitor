@@ -1,5 +1,5 @@
 {
-  "data_changed_at": "2026-12-19T15:41:03+08:00",
+  "data_changed_at": "2026-12-23T16:36:55+08:00",
   "jobs": {
     "00f759a2f953e575f257bdf3b069dfbb": {
       "categories": [
@@ -527,7 +527,7 @@
       "expired_at": null,
       "expires_at": "2027-01-16",
       "first_seen_at": "2026-12-19T15:41:03+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -579,7 +579,7 @@
       "expired_at": null,
       "expires_at": "2027-01-06",
       "first_seen_at": "2026-12-07T19:17:10+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -787,10 +787,10 @@
       "employment_types": [
         "Contract"
       ],
-      "expired_at": null,
+      "expired_at": "2026-12-23T16:36:55+08:00",
       "expires_at": "2026-12-23",
       "first_seen_at": "2026-12-19T15:41:03+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -824,7 +824,7 @@
       ],
       "source_job_id": "275b9d3fe2cebe437f9b3ae96a1aee16",
       "source_job_post_id": "MCF-2026-2235297",
-      "status": "active",
+      "status": "expired",
       "title": "Senior Actuarial Analyst – Experience Studies (8-Month Contract - up to $11,000 monthly)",
       "url": "https://www.mycareersfuture.gov.sg/job/accounting/senior-actuarial-analyst-%E2%80%93-experience-studies-lma-recruitment-singapore-275b9d3fe2cebe437f9b3ae96a1aee16",
       "vacancies": 1
@@ -1645,7 +1645,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2178,7 +2178,7 @@
       "expired_at": null,
       "expires_at": "2027-01-10",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2391,7 +2391,7 @@
       "expired_at": null,
       "expires_at": "2027-01-10",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2596,7 +2596,7 @@
       "expired_at": null,
       "expires_at": "2027-01-10",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2652,7 +2652,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2759,7 +2759,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-09-26T15:26:12+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -2917,10 +2917,10 @@
       "employment_types": [
         "Contract"
       ],
-      "expired_at": null,
+      "expired_at": "2026-12-23T16:36:55+08:00",
       "expires_at": "2026-12-23",
       "first_seen_at": "2026-12-19T15:41:03+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2954,7 +2954,7 @@
       ],
       "source_job_id": "9e8a059998b0c6779df3e3645e5cdf52",
       "source_job_post_id": "MCF-2026-2235285",
-      "status": "active",
+      "status": "expired",
       "title": "Actuarial Analyst - Experience Studies (12-months Contract - Open to Juniors!)",
       "url": "https://www.mycareersfuture.gov.sg/job/accounting/actuarial-analyst-experience-studies-lma-recruitment-singapore-9e8a059998b0c6779df3e3645e5cdf52",
       "vacancies": 1
@@ -3026,7 +3026,7 @@
       "expired_at": null,
       "expires_at": "2026-12-25",
       "first_seen_at": "2026-11-25T19:03:54+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3078,7 +3078,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -3125,7 +3125,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3393,7 +3393,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3449,7 +3449,7 @@
       "expired_at": null,
       "expires_at": "2026-12-30",
       "first_seen_at": "2026-12-19T15:41:03+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3505,7 +3505,7 @@
       "expired_at": null,
       "expires_at": "2027-01-08",
       "first_seen_at": "2026-12-09T22:35:51+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3713,7 +3713,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-13T23:49:21+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3915,7 +3915,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -3949,6 +3949,64 @@
       "status": "active",
       "title": "Actuarial Analyst - 6 Months Contract - up to SGD6k",
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/actuarial-analyst-6-months-contract-sgd6k-morgan-mckinley-c98674ba8cec83388bd03ac27f21cd80",
+      "vacancies": 1
+    },
+    "c9a6912aed9c9b6bc37f04776a0e9785": {
+      "categories": [
+        "Consulting",
+        "Insurance"
+      ],
+      "company": "RANDSTAD PTE. LIMITED",
+      "company_uen": "199304055W",
+      "description": "About the company\nAn international life & health reinsurance group with established operations in Singapore.\nAbout the job\nTake ownership of the modelling engines behind core life and health portfolios, shaping how valuation, pricing, and financial reporting teams rely on them across the region.\nLead end-to-end development and enhancement of actuarial projection models covering protection, critical illness, and medical lines.\nStrengthen model risk controls across validation, documentation, version control, and audit readiness against regulatory standards.\nModernise modelling workflows, ETL pipelines, and reporting processes through practical automation, standardisation, programming and data automation tools.\nCoach a team of actuarial modellers while advising valuation, pricing, and finance stakeholders on technical trade-offs.\nAbout the manager/team\nYou will lead a team of technical modelling specialists in Singapore, partnering closely with local, regional, and group actuarial functions.\nSkills and experience required\nQualified actuary (FIA, FSA, FIAA, or equivalent) with at least 5 years of post-qualified experience.\nLife and health insurance or reinsurance background.\nTrack record building actuarial projection models in Prophet, AXIS, or similar platforms.\nWorking fluency in IFRS 17, Solvency II, alongside prior experience mentoring or leading modelling professionals.\nTo apply online please use the 'apply' function, alternatively you may contact Lynette Lim.\n(EA: 94C3609/ R1435181 )",
+      "employment_types": [
+        "Permanent",
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-20",
+      "first_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 10,
+      "position_levels": [
+        "Manager"
+      ],
+      "posted_at": "2026-12-21",
+      "reopened_at": null,
+      "salary_max": 20000,
+      "salary_min": 18000,
+      "salary_period": "Monthly",
+      "skills": [
+        "IFRS",
+        "Mentoring",
+        "Analytical Thinking",
+        "Valuation",
+        "ETL Tools",
+        "Reinsurance",
+        "regulatory standards",
+        "Documentation",
+        "Automation Tools",
+        "Workflow Development",
+        "Critical Illness",
+        "Actuarial Science",
+        "Life Insurance",
+        "Reporting Processes",
+        "Actuaries",
+        "Product Pricing",
+        "Consulting",
+        "Health Insurance",
+        "Platforms",
+        "Technical Support"
+      ],
+      "source_job_id": "c9a6912aed9c9b6bc37f04776a0e9785",
+      "source_job_post_id": "MCF-2026-2259841",
+      "status": "active",
+      "title": "Regional Actuarial Modelling Lead",
+      "url": "https://www.mycareersfuture.gov.sg/job/consulting/regional-actuarial-modelling-lead-randstad-c9a6912aed9c9b6bc37f04776a0e9785",
       "vacancies": 1
     },
     "cb5db5a59c5f8987add45004b211c654": {
@@ -4211,6 +4269,65 @@
       "url": "https://www.mycareersfuture.gov.sg/job/accounting/actuarial-senior-associate-pricewaterhousecoopers-professional-services-d23b95c472dede87dbe3d3cb0d19bc0e",
       "vacancies": 5
     },
+    "d255030b911d261deb82c30e00d09b43": {
+      "categories": [
+        "Consulting",
+        "Information Technology",
+        "Insurance"
+      ],
+      "company": "RANDSTAD PTE. LIMITED",
+      "company_uen": "199304055W",
+      "description": "About the company\nA global life and health reinsurer with established operations in Singapore.\nAbout the job\nBridge actuarial judgement with modern software and data engineering to modernise modelling workflows, sharpen analytical insight, and embed governed AI across life and health reinsurance.\nBuild, optimise and maintain automated actuarial modelling tools, data pipelines and analytical workflows across life and health portfolios.\nSupport end-to-end model updates, experience studies and assumption reviews through rigorous data validation, testing and peer review.\nEvaluate and embed AI and machine learning capabilities into day-to-day actuarial processes with strong controls, output validation and risk governance.\nPartner with actuarial, business and technology stakeholders to translate technical developments into clear documentation and scalable solutions.\nAbout the manager/team\nYou will join an actuarial analytics function, collaborating closely with business and technology teams across local and regional portfolios.\nSkills and experience required\nLife and health insurance or reinsurance experience across modelling, experience studies, pricing, valuation or corporate actuarial functions.\nStrong hands-on coding and data skills in Python, alongside experience with SQL, C++, VBA, or Databricks.\nFamiliarity with actuarial modelling platforms, or exposure to large language model (LLM) applications, API integration or large-scale analytical workflows.\nPractical exposure to AI tools or machine learning solutions in a business setting, with progress towards or completion of recognised actuarial qualifications as an advantage.\nTo apply online please use the 'apply' function, alternatively you may contact Lynette Lim.\n(EA: 94C3609/ R1435181)",
+      "employment_types": [
+        "Permanent",
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-20",
+      "first_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 5,
+      "position_levels": [
+        "Professional"
+      ],
+      "posted_at": "2026-12-21",
+      "reopened_at": null,
+      "salary_max": 8500,
+      "salary_min": 7500,
+      "salary_period": "Monthly",
+      "skills": [
+        "Machine Learning",
+        "Technical Documentation",
+        "Applications",
+        "Analytical Thinking",
+        "Big Data",
+        "Valuation",
+        "Data Pipeline",
+        "C Language",
+        "VBA",
+        "Databricks",
+        "Data Engineering",
+        "SQL",
+        "LLMs",
+        "Python",
+        "Life Insurance",
+        "Actuaries",
+        "Actuarial qualifications",
+        "Data Science",
+        "Language Models",
+        "Validation Studies"
+      ],
+      "source_job_id": "d255030b911d261deb82c30e00d09b43",
+      "source_job_post_id": "MCF-2026-2259814",
+      "status": "active",
+      "title": "Senior Actuarial Analytics Specialist",
+      "url": "https://www.mycareersfuture.gov.sg/job/consulting/senior-actuarial-analytics-specialist-randstad-d255030b911d261deb82c30e00d09b43",
+      "vacancies": 1
+    },
     "d3c4c04679f1f7eaa9d3e2530c10c867": {
       "categories": [
         "Banking and Finance"
@@ -4325,7 +4442,7 @@
       "expired_at": null,
       "expires_at": "2027-01-06",
       "first_seen_at": "2026-12-07T19:17:10+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4378,7 +4495,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4563,6 +4680,58 @@
       "url": "https://www.mycareersfuture.gov.sg/job/others/assistant-manager-actuarial-manulife-dd521dbda30ffbfe968a14c2b4b79ae4",
       "vacancies": 1
     },
+    "e30f04d71127e23e184b840f2fa6a2c1": {
+      "categories": [
+        "Banking and Finance"
+      ],
+      "company": "MICHAEL PAGE INTERNATIONAL PTE LTD",
+      "company_uen": "199804751N",
+      "description": "Gain exposure to actuarial experience studies and fund management\nWork with regional stakeholders on business-critical projects\nAbout Our Client\nOur client is a well-established player in the insurance industry with a strong presence across multiple markets. The organization is recognized for its commitment to innovation, robust risk management practices, and collaborative working environment. Employees have the opportunity to work alongside experienced actuarial professionals and contribute to projects that support business growth and strategic decision-making.\nJob Description\nAs an Actuarial Analyst, you will support a range of actuarial activities across experience studies, fund management, and business initiatives. Key responsibilities include:\nAssist in experience monitoring and analysis to support actuarial decision-making.\nSupport assumption setting exercises and sensitivity testing activities.\nContribute to the management and reporting of actuarial and business insights.\nPrepare monthly and quarterly management information for key stakeholders.\nParticipate in product onboarding and implementation initiatives.\nProvide actuarial support for ad hoc projects and business requirements.\nCollaborate with regional teams, consultants, and internal stakeholders to ensure compliance with regulatory and governance requirements.\nThe Successful Applicant\nYou will ideally possess:\nMin 2 years of actuarial experience, preferably within life insurance or financial services.\nBachelor's degree in Actuarial Science, Mathematics, Statistics, Quantitative Finance, Economics, Data Science, Engineering, or a related quantitative discipline.\nStrong analytical and problem-solving capabilities.\nEffective written and verbal communication skills.\nAbility to work independently while also collaborating within cross-functional teams.\nStrong interpersonal skills and a positive, proactive attitude.\nExposure to actuarial modelling or data analytics tools such as Prophet, SQL, or Python would be advantageous.\nProgress toward actuarial professional qualifications is preferred but not essential.\nWhat's on Offer\nThis opportunity offers valuable exposure to actuarial experience studies, fund management activities, and strategic business projects within a leading insurance environment. Successful candidates can expect a collaborative culture, opportunities to learn from experienced actuarial professionals, and exposure to regional stakeholders and business initiatives that will support long-term career development.\nContact\nCarine Cui (Lic No: R23117732 / EA no: 18S9099)\nQuote job ref\nJN-092026-7110921\nPhone number\n+65 6416 9806\nMichael Page International Pte Ltd | Registration No. 199804751N",
+      "employment_types": [
+        "Contract"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-22",
+      "first_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "location": "Islandwide",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 2,
+      "position_levels": [
+        "Professional"
+      ],
+      "posted_at": "2026-12-23",
+      "reopened_at": null,
+      "salary_max": 8000,
+      "salary_min": 5000,
+      "salary_period": "Monthly",
+      "skills": [
+        "Analytical Capability",
+        "Business Insights",
+        "Interpersonal Skills",
+        "Science and Math",
+        "Actuarial Support",
+        "Cross-functional Coordination",
+        "Economics",
+        "onboarding programmes",
+        "Actuarial Consulting",
+        "Python",
+        "Actuarial qualifications",
+        "Test and Support",
+        "Data Science",
+        "Provide management information",
+        "Good Written Communication Skills",
+        "collaborate with external team"
+      ],
+      "source_job_id": "e30f04d71127e23e184b840f2fa6a2c1",
+      "source_job_post_id": "MCF-2026-2269352",
+      "status": "active",
+      "title": "Actuarial Analyst (Life Insurance)",
+      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/actuarial-analyst-michael-page-international-e30f04d71127e23e184b840f2fa6a2c1",
+      "vacancies": 2
+    },
     "e4689fa148ddd57c7293a76e3919f733": {
       "categories": [
         "Banking and Finance",
@@ -4629,7 +4798,7 @@
       "expired_at": null,
       "expires_at": "2027-01-08",
       "first_seen_at": "2026-12-09T22:35:51+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4888,7 +5057,7 @@
       "expired_at": null,
       "expires_at": "2026-12-30",
       "first_seen_at": "2026-12-19T15:41:03+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -5097,7 +5266,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -5202,7 +5371,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -5258,7 +5427,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -5310,7 +5479,7 @@
       "expired_at": null,
       "expires_at": "2027-01-15",
       "first_seen_at": "2026-12-19T15:41:03+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -5362,7 +5531,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-21T16:41:11+08:00",
+      "last_seen_at": "2026-12-23T16:36:55+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -6357,6 +6526,17 @@
       "fetched": 70,
       "matching": 27,
       "new": 0,
+      "reopened": 0,
+      "status": "success"
+    },
+    {
+      "active": 28,
+      "checked_at": "2026-12-23T16:36:55+08:00",
+      "data_changed": true,
+      "expired": 2,
+      "fetched": 70,
+      "matching": 30,
+      "new": 3,
       "reopened": 0,
       "status": "success"
     }
