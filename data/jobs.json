@@ -1,5 +1,5 @@
 {
-  "data_changed_at": "2026-12-23T16:36:55+08:00",
+  "data_changed_at": "2026-12-25T16:50:26+08:00",
   "jobs": {
     "00f759a2f953e575f257bdf3b069dfbb": {
       "categories": [
@@ -527,7 +527,7 @@
       "expired_at": null,
       "expires_at": "2027-01-16",
       "first_seen_at": "2026-12-19T15:41:03+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -579,7 +579,7 @@
       "expired_at": null,
       "expires_at": "2027-01-06",
       "first_seen_at": "2026-12-07T19:17:10+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -1315,6 +1315,65 @@
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/divisional-finance-officer-consumer-lines-chubb-asia-pacific-474ad5b538a4aa1b2a29e16aa6fdab88",
       "vacancies": 1
     },
+    "477b9d631097e62bf14f76a8ab35398d": {
+      "categories": [
+        "Banking and Finance",
+        "Consulting",
+        "Insurance"
+      ],
+      "company": "RANDSTAD PTE. LIMITED",
+      "company_uen": "199304055W",
+      "description": "About the company\nA general insurer with established personal lines operations in Singapore.\nAbout the job\nOwn technical-to-commercial rating, reserving-aligned pricing governance, and portfolio steering across personal lines while turning modern analytics outputs into defensible rates.\nLead frequency, severity, NCD, and elasticity modelling to translate loss-trend diagnostics into commercial rate revisions.\nPartner with data science and underwriting teams to validate challenger models, preserve explainability, and deploy governed pricing.\nDefend pricing committees, reinsurance renewals, and regulatory reviews with robust model documentation and RBC 2 discipline.\nStructure underwriting authority matrices, referral rules, and discount controls to protect combined-ratio performance across channels.\nabout the manager/team\nYou will collaborate closely with underwriting, claims, finance, and analytics stakeholders across Singapore and regional pricing functions.\nSkills and experience required\nQualified or near-qualified actuary (FIA, FIAA, FCAS, or FSA) with general insurance personal lines pricing experience.\nStrong command of GLM and modern pricing pipelines, translating technical signals into elasticity-aware commercial rate tables.\nHands-on experience reconciling pricing assumptions with claims inflation, reinsurance structures, and regulatory governance expectations.\nDemonstrated Manager or Senior Manager pricing ownership from carrier or consultancy environments.\nTo apply online please use the 'apply' function, alternatively you may contact Lynette Lim.\n(EA: 94C3609/ R1435181 )",
+      "employment_types": [
+        "Permanent",
+        "Full Time"
+      ],
+      "expired_at": null,
+      "expires_at": "2027-01-23",
+      "first_seen_at": "2026-12-25T16:50:26+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
+      "location": "Central",
+      "matched_criteria": [
+        "Title: actuarial"
+      ],
+      "minimum_years_experience": 8,
+      "position_levels": [
+        "Professional"
+      ],
+      "posted_at": "2026-12-24",
+      "reopened_at": null,
+      "salary_max": 16000,
+      "salary_min": 14000,
+      "salary_period": "Monthly",
+      "skills": [
+        "Management Fee",
+        "Cost Accounting",
+        "Corporate Governance Policies",
+        "Microsoft Excel",
+        "technically qualified",
+        "FSA",
+        "Valuation",
+        "Regulatory Affairs",
+        "Linear Models",
+        "Cost Management",
+        "Consulting Methodologies",
+        "Variance Analysis",
+        "Managerial",
+        "Pricing Policy",
+        "Actuaries",
+        "Actuarial qualifications",
+        "Product Development",
+        "Radar",
+        "Pricing Development",
+        "Personal Lines Insurance"
+      ],
+      "source_job_id": "477b9d631097e62bf14f76a8ab35398d",
+      "source_job_post_id": "MCF-2026-2273927",
+      "status": "active",
+      "title": "Pricing Actuarial Manager/Senior Manager (General Insurance)",
+      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/pricing-actuarial-managersenior-manager-randstad-477b9d631097e62bf14f76a8ab35398d",
+      "vacancies": 1
+    },
     "4b8057b874792baa3e4fb28472899d4c": {
       "categories": [
         "Insurance"
@@ -1645,7 +1704,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2178,7 +2237,7 @@
       "expired_at": null,
       "expires_at": "2027-01-10",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2391,7 +2450,7 @@
       "expired_at": null,
       "expires_at": "2027-01-10",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2596,7 +2655,7 @@
       "expired_at": null,
       "expires_at": "2027-01-10",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -2652,7 +2711,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -2759,7 +2818,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-09-26T15:26:12+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: Actuary"
@@ -3023,10 +3082,10 @@
       "employment_types": [
         "Permanent"
       ],
-      "expired_at": null,
+      "expired_at": "2026-12-25T16:50:26+08:00",
       "expires_at": "2026-12-25",
       "first_seen_at": "2026-11-25T19:03:54+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3060,7 +3119,7 @@
       ],
       "source_job_id": "a13175eda2ea58519f238f09f296b466",
       "source_job_post_id": "MCF-2026-2109730",
-      "status": "active",
+      "status": "expired",
       "title": "Lead UI/UX Product Designer",
       "url": "https://www.mycareersfuture.gov.sg/job/insurance/lead-uiux-product-designer-zurich-insurance-company-a13175eda2ea58519f238f09f296b466",
       "vacancies": 1
@@ -3078,7 +3137,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -3125,7 +3184,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3393,7 +3452,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3449,7 +3508,7 @@
       "expired_at": null,
       "expires_at": "2026-12-30",
       "first_seen_at": "2026-12-19T15:41:03+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3505,7 +3564,7 @@
       "expired_at": null,
       "expires_at": "2027-01-08",
       "first_seen_at": "2026-12-09T22:35:51+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -3713,7 +3772,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-13T23:49:21+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -3915,7 +3974,7 @@
       "expired_at": null,
       "expires_at": "2027-01-03",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -3966,7 +4025,7 @@
       "expired_at": null,
       "expires_at": "2027-01-20",
       "first_seen_at": "2026-12-23T16:36:55+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4285,7 +4344,7 @@
       "expired_at": null,
       "expires_at": "2027-01-20",
       "first_seen_at": "2026-12-23T16:36:55+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4442,7 +4501,7 @@
       "expired_at": null,
       "expires_at": "2027-01-06",
       "first_seen_at": "2026-12-07T19:17:10+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -4495,7 +4554,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -4693,7 +4752,7 @@
       "expired_at": null,
       "expires_at": "2027-01-22",
       "first_seen_at": "2026-12-23T16:36:55+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Islandwide",
       "matched_criteria": [
         "Title: actuarial"
@@ -4798,7 +4857,7 @@
       "expired_at": null,
       "expires_at": "2027-01-08",
       "first_seen_at": "2026-12-09T22:35:51+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -5057,7 +5116,7 @@
       "expired_at": null,
       "expires_at": "2026-12-30",
       "first_seen_at": "2026-12-19T15:41:03+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -5266,7 +5325,7 @@
       "expired_at": null,
       "expires_at": "2026-12-26",
       "first_seen_at": "2026-11-27T18:43:13+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -5371,7 +5430,7 @@
       "expired_at": null,
       "expires_at": "2027-01-02",
       "first_seen_at": "2026-12-05T18:27:34+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Company: ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)"
@@ -5427,7 +5486,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -5479,7 +5538,7 @@
       "expired_at": null,
       "expires_at": "2027-01-15",
       "first_seen_at": "2026-12-19T15:41:03+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -5531,7 +5590,7 @@
       "expired_at": null,
       "expires_at": "2027-01-11",
       "first_seen_at": "2026-12-12T01:55:43+08:00",
-      "last_seen_at": "2026-12-23T16:36:55+08:00",
+      "last_seen_at": "2026-12-25T16:50:26+08:00",
       "location": "Central",
       "matched_criteria": [
         "Title: actuarial"
@@ -6537,6 +6596,17 @@
       "fetched": 70,
       "matching": 30,
       "new": 3,
+      "reopened": 0,
+      "status": "success"
+    },
+    {
+      "active": 28,
+      "checked_at": "2026-12-25T16:50:26+08:00",
+      "data_changed": true,
+      "expired": 1,
+      "fetched": 68,
+      "matching": 29,
+      "new": 1,
       "reopened": 0,
       "status": "success"
     }
